@@ -1,0 +1,31 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw, Interim & Processed Datasets (keep directory structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Serialized Model Binaries
+models/classification/*
+!models/classification/.gitkeep
+models/regression/*
+!models/regression/.gitkeep
+models/clustering/*
+!models/clustering/.gitkeep
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
