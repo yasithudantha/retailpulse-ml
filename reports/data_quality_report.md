@@ -1,6 +1,6 @@
 # Sprint 02 — Data Cleaning & Quality Audit Report
 
-- **Generated (UTC):** `2026-12-11T12:19:59.153648+00:00`
+- **Generated (UTC):** `2026-12-11T12:47:50.650051+00:00`
 - **Clean Date Range:** `2009-12-01 07:45:00` to `2011-12-09 12:50:00`
 - **Row Conservation Check:** `PASSED`
 
@@ -25,15 +25,25 @@
 | `malformed_or_non_product_cancellation` | 1,190 |
 | `bad_debt_or_negative_price` | 6 |
 
-## 3. Clean Dataset Financial & Entity KPIs
+## 3. Order-to-Cancellation Reconciliation
+
+| Reconciliation Metric | Value |
+| :--- | ---: |
+| Fully Cancelled Order Lines (`net_quantity == 0`) | 6,678 |
+| Partially Cancelled Order Lines | 9,004 |
+| Total Reconciled Cancelled Units | 450,259 |
+| Reconciled Cancellation Value | £730,653.14 |
+
+## 4. Clean Dataset Financial & Entity KPIs
 
 | Metric | Value |
 | :--- | ---: |
 | Unique Clean Invoices | 39,516 |
 | Unique Clean SKUs | 4,724 |
 | Unique Identified Customers | 5,852 |
-| Unique Countries | 43 |
-| Total Units Sold | 11,188,044 |
+| Unique Canonical Countries | 43 |
+| Gross Units Sold / Net Units Sold | 11,188,044 / 10,737,785 |
 | Gross Merchandise Value (All Clean) | £19,643,861.62 |
-| Gross Merchandise Value (Identified Customers) | £17,068,582.72 |
-| Valid Cancellation Value | £-716,425.97 |
+| **Net Realized GMV (All Clean, post-cancellations)** | **£18,913,208.48** |
+| Identified Customer Gross GMV | £17,068,582.72 |
+| **Identified Customer Net GMV (for RFM/CLV)** | **£16,337,929.58** |
