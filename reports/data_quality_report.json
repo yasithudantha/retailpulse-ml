@@ -1,0 +1,77 @@
+{
+  "generated_at_utc": "2026-12-11T12:47:50.650051+00:00",
+  "dataset": "UCI Online Retail II",
+  "source_sheets": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "date_range": {
+    "min": "2009-12-01 07:45:00",
+    "max": "2011-12-09 12:50:00"
+  },
+  "row_reconciliation": {
+    "raw_total_rows": 1067371,
+    "exact_duplicates_removed": 34335,
+    "clean_all_transactions": 1003340,
+    "clean_identified_customer_transactions": 776579,
+    "clean_guest_transactions": 226761,
+    "valid_cancellations_separated": 17914,
+    "quarantined_invalid_rows": 11782,
+    "row_conservation_verified": true
+  },
+  "imputation_summary": {
+    "descriptions_recovered_via_stock_code": 3884
+  },
+  "quarantine_breakdown": {
+    "non_product_stock_code": 4572,
+    "non_cancellation_non_positive_qty": 3393,
+    "zero_unit_price": 2621,
+    "malformed_or_non_product_cancellation": 1190,
+    "bad_debt_or_negative_price": 6
+  },
+  "cancellation_reconciliation": {
+    "total_cancellation_rows": 17914,
+    "cancellation_match_status_counts": {
+      "partial_or_multi_line": 9685,
+      "exact_full_line": 6190,
+      "unmatched_pre_window_or_no_prior": 1585,
+      "unmatched_no_customer_id": 328,
+      "partially_reconciled": 126
+    },
+    "total_cancelled_units_reconciled": 450259,
+    "fully_cancelled_order_lines": 6678,
+    "partially_cancelled_order_lines": 9004,
+    "reconciled_cancellation_value_gbp": 730653.14
+  },
+  "clean_dataset_kpis": {
+    "unique_invoices": 39516,
+    "unique_products": 4724,
+    "unique_identified_customers": 5852,
+    "unique_countries": 43,
+    "gross_units_sold": 11188044,
+    "net_units_sold": 10737785,
+    "gross_merchandise_value_gbp": 19643861.62,
+    "net_merchandise_value_gbp": 18913208.48,
+    "identified_customer_gross_gmv_gbp": 17068582.72,
+    "identified_customer_net_gmv_gbp": 16337929.58,
+    "valid_cancellation_raw_value_gbp": -716425.97
+  },
+  "clean_schema_dtypes": {
+    "invoice_no": "string",
+    "stock_code": "string",
+    "description": "string",
+    "quantity": "int64",
+    "invoice_date": "datetime64[us]",
+    "unit_price": "float64",
+    "customer_id": "Int64",
+    "country": "string",
+    "line_total": "float64",
+    "is_cancellation": "boolean",
+    "invoice_year": "int32",
+    "invoice_month": "int32",
+    "cancelled_qty": "int64",
+    "net_quantity": "int64",
+    "net_line_total": "float64",
+    "is_fully_cancelled": "bool"
+  }
+}
