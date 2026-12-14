@@ -1,0 +1,489 @@
+{
+  "generated_at_utc": "2026-12-14T08:47:05.212346+00:00",
+  "snapshot_date": "2011-12-10 12:50:00",
+  "purchasing_behaviour_kpis": {
+    "total_unique_customers_all": 5852,
+    "active_customers_with_net_orders": 5839,
+    "fully_cancelled_only_customers": 13,
+    "mean_invoices_per_active_customer": 6.22,
+    "median_invoices_per_active_customer": 3.0,
+    "mean_unique_products_per_customer": 82.34,
+    "median_unique_products_per_customer": 45.0,
+    "mean_total_units_per_customer": 1720.92,
+    "median_total_units_per_customer": 478.0,
+    "mean_total_spend_per_customer_gbp": 2798.07,
+    "median_total_spend_per_customer_gbp": 844.86,
+    "mean_aov_per_customer_gbp": 358.12,
+    "median_aov_per_customer_gbp": 273.23,
+    "mean_qty_per_order_customer_avg": 239.97,
+    "median_qty_per_order_customer_avg": 153.67
+  },
+  "top_10_by_spend": [
+    {
+      "customer_id": 18102,
+      "primary_country": "United Kingdom",
+      "monetary": 578408.64,
+      "frequency": 145,
+      "total_net_units": 180933,
+      "unique_products_bought": 382,
+      "avg_order_value": 3989.03,
+      "recency_days": 1.04
+    },
+    {
+      "customer_id": 14646,
+      "primary_country": "Netherlands",
+      "monetary": 522886.19,
+      "frequency": 143,
+      "total_net_units": 364956,
+      "unique_products_bought": 960,
+      "avg_order_value": 3656.55,
+      "recency_days": 2.03
+    },
+    {
+      "customer_id": 14156,
+      "primary_country": "Ireland",
+      "monetary": 297877.78,
+      "frequency": 142,
+      "total_net_units": 162211,
+      "unique_products_bought": 1443,
+      "avg_order_value": 2097.73,
+      "recency_days": 10.08
+    },
+    {
+      "customer_id": 14911,
+      "primary_country": "Ireland",
+      "monetary": 258640.88,
+      "frequency": 370,
+      "total_net_units": 141395,
+      "unique_products_bought": 2546,
+      "avg_order_value": 699.03,
+      "recency_days": 1.87
+    },
+    {
+      "customer_id": 17450,
+      "primary_country": "United Kingdom",
+      "monetary": 233643.91,
+      "frequency": 49,
+      "total_net_units": 80202,
+      "unique_products_bought": 144,
+      "avg_order_value": 4768.24,
+      "recency_days": 8.97
+    },
+    {
+      "customer_id": 13694,
+      "primary_country": "United Kingdom",
+      "monetary": 190130.56,
+      "frequency": 141,
+      "total_net_units": 184920,
+      "unique_products_bought": 896,
+      "avg_order_value": 1348.44,
+      "recency_days": 4.14
+    },
+    {
+      "customer_id": 17511,
+      "primary_country": "United Kingdom",
+      "monetary": 168728.06,
+      "frequency": 59,
+      "total_net_units": 115509,
+      "unique_products_bought": 657,
+      "avg_order_value": 2859.8,
+      "recency_days": 3.11
+    },
+    {
+      "customer_id": 12415,
+      "primary_country": "Australia",
+      "monetary": 143107.02,
+      "frequency": 23,
+      "total_net_units": 91016,
+      "unique_products_bought": 496,
+      "avg_order_value": 6222.04,
+      "recency_days": 24.94
+    },
+    {
+      "customer_id": 16684,
+      "primary_country": "United Kingdom",
+      "monetary": 141524.24,
+      "frequency": 53,
+      "total_net_units": 101097,
+      "unique_products_bought": 184,
+      "avg_order_value": 2670.27,
+      "recency_days": 4.95
+    },
+    {
+      "customer_id": 15061,
+      "primary_country": "United Kingdom",
+      "monetary": 124962.93,
+      "frequency": 126,
+      "total_net_units": 73601,
+      "unique_products_bought": 130,
+      "avg_order_value": 991.77,
+      "recency_days": 4.03
+    }
+  ],
+  "top_10_by_purchases": [
+    {
+      "customer_id": 14911,
+      "primary_country": "Ireland",
+      "frequency": 370,
+      "unique_products_bought": 2546,
+      "total_net_units": 141395,
+      "monetary": 258640.88,
+      "avg_order_value": 699.03,
+      "avg_qty_per_order": 382.15
+    },
+    {
+      "customer_id": 12748,
+      "primary_country": "United Kingdom",
+      "frequency": 316,
+      "unique_products_bought": 2283,
+      "total_net_units": 34907,
+      "monetary": 46759.52,
+      "avg_order_value": 147.97,
+      "avg_qty_per_order": 110.47
+    },
+    {
+      "customer_id": 17841,
+      "primary_country": "United Kingdom",
+      "frequency": 211,
+      "unique_products_bought": 2115,
+      "total_net_units": 36141,
+      "monetary": 67281.87,
+      "avg_order_value": 318.87,
+      "avg_qty_per_order": 171.28
+    },
+    {
+      "customer_id": 15311,
+      "primary_country": "United Kingdom",
+      "frequency": 205,
+      "unique_products_bought": 863,
+      "total_net_units": 68713,
+      "monetary": 111755.33,
+      "avg_order_value": 545.15,
+      "avg_qty_per_order": 335.19
+    },
+    {
+      "customer_id": 13089,
+      "primary_country": "United Kingdom",
+      "frequency": 199,
+      "unique_products_bought": 857,
+      "total_net_units": 57948,
+      "monetary": 109946.15,
+      "avg_order_value": 552.49,
+      "avg_qty_per_order": 291.2
+    },
+    {
+      "customer_id": 14606,
+      "primary_country": "United Kingdom",
+      "frequency": 183,
+      "unique_products_bought": 1259,
+      "total_net_units": 14895,
+      "monetary": 29055.37,
+      "avg_order_value": 158.77,
+      "avg_qty_per_order": 81.39
+    },
+    {
+      "customer_id": 17850,
+      "primary_country": "United Kingdom",
+      "frequency": 155,
+      "unique_products_bought": 100,
+      "total_net_units": 20913,
+      "monetary": 50659.85,
+      "avg_order_value": 326.84,
+      "avg_qty_per_order": 134.92
+    },
+    {
+      "customer_id": 18102,
+      "primary_country": "United Kingdom",
+      "frequency": 145,
+      "unique_products_bought": 382,
+      "total_net_units": 180933,
+      "monetary": 578408.64,
+      "avg_order_value": 3989.03,
+      "avg_qty_per_order": 1247.81
+    },
+    {
+      "customer_id": 14646,
+      "primary_country": "Netherlands",
+      "frequency": 143,
+      "unique_products_bought": 960,
+      "total_net_units": 364956,
+      "monetary": 522886.19,
+      "avg_order_value": 3656.55,
+      "avg_qty_per_order": 2552.14
+    },
+    {
+      "customer_id": 14156,
+      "primary_country": "Ireland",
+      "frequency": 142,
+      "unique_products_bought": 1443,
+      "total_net_units": 162211,
+      "monetary": 297877.78,
+      "avg_order_value": 2097.73,
+      "avg_qty_per_order": 1142.33
+    }
+  ],
+  "frequency_kpis": {
+    "active_customers_evaluated": 5839,
+    "one_time_customers": 1614,
+    "one_time_customer_pct": 27.64,
+    "repeat_customers": 4225,
+    "repeat_customer_pct": 72.36,
+    "repeat_buyer_revenue_share_pct": 96.64,
+    "frequent_customers_ge_q3_count": 1490,
+    "frequent_customer_q3_threshold_orders": 7.0,
+    "regular_customers_count": 571,
+    "regular_customers_pct": 9.78,
+    "long_gap_customers_gt_180d_count": 1728,
+    "long_gap_customers_pct": 29.59,
+    "mean_consecutive_gap_days": 103.86,
+    "median_consecutive_gap_days": 57.5,
+    "p90_max_gap_days": 352.02
+  },
+  "frequency_tiers": [
+    {
+      "frequency_tier": "1 Order (One-Time)",
+      "customer_count": 1614,
+      "total_orders": 1614,
+      "total_net_revenue": 549329.45,
+      "median_spend": 224.815,
+      "median_recency_days": 386.82,
+      "customer_share_pct": 27.64,
+      "revenue_share_pct": 3.36
+    },
+    {
+      "frequency_tier": "2 Orders (Occasional)",
+      "customer_count": 952,
+      "total_orders": 1904,
+      "total_net_revenue": 664173.92,
+      "median_spend": 506.395,
+      "median_recency_days": 203.38,
+      "customer_share_pct": 16.3,
+      "revenue_share_pct": 4.07
+    },
+    {
+      "frequency_tier": "3-5 Orders (Developing)",
+      "customer_count": 1498,
+      "total_orders": 5683,
+      "total_net_revenue": 1906173.77,
+      "median_spend": 1003.475,
+      "median_recency_days": 85.44,
+      "customer_share_pct": 25.66,
+      "revenue_share_pct": 11.67
+    },
+    {
+      "frequency_tier": "6-10 Orders (Frequent)",
+      "customer_count": 923,
+      "total_orders": 6965,
+      "total_net_revenue": 2525765.21,
+      "median_spend": 2154.2,
+      "median_recency_days": 43.16,
+      "customer_share_pct": 15.81,
+      "revenue_share_pct": 15.46
+    },
+    {
+      "frequency_tier": "11+ Orders (Power Buyer)",
+      "customer_count": 852,
+      "total_orders": 20137,
+      "total_net_revenue": 10692487.23,
+      "median_spend": 5973.585,
+      "median_recency_days": 17.83,
+      "customer_share_pct": 14.59,
+      "revenue_share_pct": 65.45
+    }
+  ],
+  "spending_kpis": {
+    "mean_spend_gbp": 2798.07,
+    "median_spend_gbp": 844.86,
+    "std_spend_gbp": 13821.77,
+    "q1_spend_gbp": 334.81,
+    "q3_spend_gbp": 2180.02,
+    "iqr_spend_gbp": 1845.21,
+    "p95_spend_gbp": 8941.83,
+    "max_spend_gbp": 578408.64,
+    "spend_skewness": 26.8735,
+    "high_value_customers_ge_q3_count": 1460,
+    "low_value_customers_lt_q1_count": 1460
+  },
+  "frequency_revenue_relationship": {
+    "pearson_r_raw": 0.6234,
+    "pearson_p_raw": 0.0,
+    "spearman_rho": 0.8586,
+    "spearman_p": 0.0,
+    "kendall_tau": 0.7069,
+    "kendall_p": 0.0,
+    "log10_pearson_r": 0.8548,
+    "log10_pearson_p": 0.0,
+    "log_log_elasticity_slope": 1.152,
+    "log_log_intercept": 2.3482,
+    "log_log_r_squared": 0.7306,
+    "quantity_monetary_spearman_rho": 0.9468
+  },
+  "spend_tiers": [
+    {
+      "spend_tier": "Low-Value (< Q1)",
+      "customer_count": 1460,
+      "total_revenue_gbp": 275787.08,
+      "mean_spend_gbp": 188.8952602739726,
+      "median_spend_gbp": 183.32,
+      "mean_frequency": 1.3034246575342465,
+      "median_frequency": 1.0,
+      "mean_total_units": 124.33493150684932,
+      "mean_aov_gbp": 159.67446575342467,
+      "customer_share_pct": 25.0,
+      "revenue_share_pct": 1.69
+    },
+    {
+      "spend_tier": "Mid-Value (Q1 - Q3)",
+      "customer_count": 2919,
+      "total_revenue_gbp": 2813059.83,
+      "mean_spend_gbp": 963.706690647482,
+      "median_spend_gbp": 844.86,
+      "mean_frequency": 3.6002055498458376,
+      "median_frequency": 3.0,
+      "mean_total_units": 591.7667009249743,
+      "mean_aov_gbp": 332.16996574169235,
+      "customer_share_pct": 49.99,
+      "revenue_share_pct": 17.22
+    },
+    {
+      "spend_tier": "High-Value (Q3 - P95)",
+      "customer_count": 1168,
+      "total_revenue_gbp": 4917207.89,
+      "mean_spend_gbp": 4209.938261986301,
+      "median_spend_gbp": 3697.085,
+      "mean_frequency": 11.153253424657533,
+      "median_frequency": 10.0,
+      "mean_total_units": 2535.070205479452,
+      "mean_aov_gbp": 500.81659246575344,
+      "customer_share_pct": 20.0,
+      "revenue_share_pct": 30.1
+    },
+    {
+      "spend_tier": "VIP / Whale (>= P95)",
+      "customer_count": 292,
+      "total_revenue_gbp": 8331874.78,
+      "mean_spend_gbp": 28533.81773972603,
+      "median_spend_gbp": 13978.525000000001,
+      "mean_frequency": 37.205479452054796,
+      "median_frequency": 27.0,
+      "mean_total_units": 17735.003424657534,
+      "mean_aov_gbp": 1038.9300684931507,
+      "customer_share_pct": 5.0,
+      "revenue_share_pct": 51.0
+    }
+  ],
+  "rfm_distributions": [
+    {
+      "metric": "recency_days",
+      "count": 5839,
+      "mean": 200.9,
+      "std": 208.6,
+      "min": 1.0,
+      "q1": 26.0,
+      "median": 95.98,
+      "q3": 379.86,
+      "max": 739.08,
+      "iqr": 353.86,
+      "skewness": 0.8935
+    },
+    {
+      "metric": "frequency",
+      "count": 5839,
+      "mean": 6.22,
+      "std": 12.63,
+      "min": 1.0,
+      "q1": 1.0,
+      "median": 3.0,
+      "q3": 7.0,
+      "max": 370.0,
+      "iqr": 6.0,
+      "skewness": 11.9976
+    },
+    {
+      "metric": "monetary",
+      "count": 5839,
+      "mean": 2798.07,
+      "std": 13821.77,
+      "min": 2.9,
+      "q1": 334.81,
+      "median": 844.86,
+      "q3": 2180.02,
+      "max": 578408.64,
+      "iqr": 1845.21,
+      "skewness": 26.8735
+    }
+  ],
+  "rfm_segments": [
+    {
+      "rfm_segment": "High-Value Champions",
+      "customer_count": 1278,
+      "total_revenue_gbp": 11298481.05,
+      "median_recency_days": 16.884999999999998,
+      "median_frequency": 11.0,
+      "median_monetary_gbp": 3851.705,
+      "mean_monetary_gbp": 8840.751995305165,
+      "mean_aov_gbp": 437.56341158059473,
+      "mean_units": 5229.650234741784,
+      "customer_share_pct": 21.89,
+      "revenue_share_pct": 69.15
+    },
+    {
+      "rfm_segment": "Regular Loyalists",
+      "customer_count": 1401,
+      "total_revenue_gbp": 2540540.11,
+      "median_recency_days": 65.88,
+      "median_frequency": 4.0,
+      "median_monetary_gbp": 1066.57,
+      "mean_monetary_gbp": 1813.376238401142,
+      "mean_aov_gbp": 322.28759457530333,
+      "mean_units": 1135.7030692362598,
+      "customer_share_pct": 23.99,
+      "revenue_share_pct": 15.55
+    },
+    {
+      "rfm_segment": "Occasional / Promising",
+      "customer_count": 445,
+      "total_revenue_gbp": 240827.9,
+      "median_recency_days": 26.88,
+      "median_frequency": 1.0,
+      "median_monetary_gbp": 364.22,
+      "mean_monetary_gbp": 541.1862921348314,
+      "mean_aov_gbp": 359.2828764044944,
+      "mean_units": 337.22247191011235,
+      "customer_share_pct": 7.62,
+      "revenue_share_pct": 1.47
+    },
+    {
+      "rfm_segment": "At-Risk / Long-Gap",
+      "customer_count": 1065,
+      "total_revenue_gbp": 1742863.0,
+      "median_recency_days": 380.07,
+      "median_frequency": 3.0,
+      "median_monetary_gbp": 944.82,
+      "mean_monetary_gbp": 1636.4910798122066,
+      "mean_aov_gbp": 467.4009765258216,
+      "mean_units": 1225.8422535211268,
+      "customer_share_pct": 18.24,
+      "revenue_share_pct": 10.67
+    },
+    {
+      "rfm_segment": "Inactive / Hibernating",
+      "customer_count": 1650,
+      "total_revenue_gbp": 515217.52,
+      "median_recency_days": 395.985,
+      "median_frequency": 1.0,
+      "median_monetary_gbp": 245.315,
+      "mean_monetary_gbp": 312.25304242424244,
+      "mean_aov_gbp": 256.15535151515155,
+      "mean_units": 192.8969696969697,
+      "customer_share_pct": 28.26,
+      "revenue_share_pct": 3.15
+    }
+  ],
+  "documented_observations": [
+    "1. Customer Base & Cancellation-Adjusted Activity: Out of 5,852 unique identified customers, 5,839 completed net-positive orders while 13 had 100% of their orders cancelled. Active customers average 6.22 orders (median=3), 82.3 distinct SKUs, and \u00a3358.12 AOV (median AOV=\u00a3273.23).",
+    "2. Repeat Retention & Inter-Purchase Cadence: 72.36% (4,225) are repeat buyers generating 96.64% of customer net revenue, whereas 27.64% (1,614) placed only one order. Among repeat buyers, the median consecutive gap between orders is 57.5 days (mean=103.9 days); 571 buyers exhibit highly regular cadences (CV <= 0.50), while 1,728 experienced gaps > 180 days.",
+    "3. Strong Super-Linear Frequency-Monetary Scaling: Customer spend is heavily right-skewed (mean=\u00a32,798.07 vs. median=\u00a3844.86, IQR=\u00a31,845.21, skewness=26.87). Order frequency strongly drives total revenue (Spearman rho=0.8586, log-log R\u00b2=0.7306), with a log-log elasticity slope of 1.15 (> 1.0), proving frequent buyers also expand basket size.",
+    "4. RFM Segment Revenue Concentration & Churn Risk: 'High-Value Champions' represent 21.89% of active customers (1,278) yet generate 69.15% (\u00a311,298,481.05) of customer revenue (median spend \u00a33,851.70). Conversely, 'At-Risk / Long-Gap' account for 18.24% (1,065) holding \u00a31,742,863.00 in historical spend with a median recency of 380 days\u2014making them the top priority target for win-back campaigns."
+  ]
+}
