@@ -24,6 +24,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import sys
+import matplotlib
+
+if "ipykernel" not in sys.modules:
+    matplotlib.use("Agg")
+
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
 import numpy as np
@@ -569,9 +575,14 @@ def plot_top10_customer_rankings(
         fontweight="bold",
     )
 
+    def _fmt_country(series: pd.Series) -> pd.Series:
+        return series.replace({"United Kingdom": "UK"}).str.slice(0, 14)
+
     # E1: Top 10 by Revenue
     top_rev = behav_summary["top_10_by_spend"].copy().reset_index(drop=True)
-    top_rev["cust_label"] = "ID " + top_rev["customer_id"].astype(str) + " (" + top_rev["primary_country"].str.slice(0, 12) + ")"
+    top_rev["cust_label"] = (
+        "ID " + top_rev["customer_id"].astype(str) + " (" + _fmt_country(top_rev["primary_country"]) + ")"
+    )
     max_rev = max(float(top_rev["monetary"].max()), 1.0)
 
     sns.barplot(
@@ -599,7 +610,9 @@ def plot_top10_customer_rankings(
 
     # E2: Top 10 by Frequency
     top_freq = behav_summary["top_10_by_purchases"].copy().reset_index(drop=True)
-    top_freq["cust_label"] = "ID " + top_freq["customer_id"].astype(str) + " (" + top_freq["primary_country"].str.slice(0, 12) + ")"
+    top_freq["cust_label"] = (
+        "ID " + top_freq["customer_id"].astype(str) + " (" + _fmt_country(top_freq["primary_country"]) + ")"
+    )
     max_freq = max(float(top_freq["frequency"].max()), 1.0)
 
     sns.barplot(
@@ -850,8 +863,11 @@ def generate_customer_observations(
     sk = spend["spending_kpis"]
     rel = spend["frequency_revenue_relationship"]
     seg_df = rfm_meta["segment_profile_table"]
-    champ = seg_df.loc[seg_df["rfm_segment"] == "High-Value Champions"].iloc[0]
-    at_risk = seg_df.loc[seg_df["rfm_segment"] == "At-Risk / Long-Gap"].iloc[0]
+
+    champ_rows = seg_df.loc[seg_df["rfm_segment"] == "High-Value Champions"]
+    at_risk_rows = seg_df.loc[seg_df["rfm_segment"] == "At-Risk / Long-Gap"]
+    champ = champ_rows.iloc[0] if not champ_rows.empty else seg_df.iloc[0]
+    at_risk = at_risk_rows.iloc[0] if not at_risk_rows.empty else seg_df.iloc[-1]
 
     return [
         (
@@ -887,7 +903,6 @@ def generate_customer_observations(
             f"priority target for win-back campaigns."
         ),
     ]
-
 
 def render_customer_markdown_report(
     snapshot_date: pd.Timestamp,
