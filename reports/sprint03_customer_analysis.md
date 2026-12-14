@@ -1,6 +1,6 @@
 # Sprint 03 (Part 2) — Customer Behaviour, Frequency & RFM Segmentation Report
 
-- **Generated (UTC):** `2026-12-14T08:47:22.001287+00:00`
+- **Generated (UTC):** `2026-12-14T08:47:57.682495+00:00`
 - **RFM Reference Snapshot Date:** `2011-12-10 12:50:00`
 
 ## 1. Customer Purchasing Behaviour & Frequency KPIs
