@@ -1,0 +1,1711 @@
+{
+  "generated_at_utc": "2026-12-14T09:40:32.312216+00:00",
+  "performance_kpis": {
+    "total_unique_products_all": 4724,
+    "active_products_with_net_sales": 4715,
+    "fully_cancelled_only_products": 9,
+    "total_gross_units_all_products": 11188044,
+    "total_net_units_all_products": 10737785,
+    "total_net_revenue_all_products_gbp": 18913208.48,
+    "mean_net_units_per_active_product": 2277.37,
+    "median_net_units_per_active_product": 627.0,
+    "mean_net_revenue_per_active_product_gbp": 4011.28,
+    "median_net_revenue_per_active_product_gbp": 1092.71,
+    "mean_invoices_per_active_product": 209.02,
+    "median_invoices_per_active_product": 88.0,
+    "mean_asp_across_active_products_gbp": 3.54,
+    "median_asp_across_active_products_gbp": 1.96,
+    "pareto_top_20pct_skus_revenue_share_pct": 77.74,
+    "volume_revenue_spearman_rho": 0.844,
+    "volume_revenue_spearman_p": 0.0,
+    "invoice_freq_revenue_spearman_rho": 0.9176,
+    "total_clean_invoices_reference": 39516,
+    "thresholds_used": {
+      "rev_q75_gbp": 3479.91,
+      "rev_median_gbp": 1092.71,
+      "vol_q75_units": 2123.0,
+      "vol_median_units": 627.0,
+      "asp_q75_gbp": 3.93,
+      "asp_q25_gbp": 0.97
+    }
+  },
+  "top_10_by_quantity": [
+    {
+      "stock_code": "84077",
+      "description": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+      "net_units_sold": 104651,
+      "net_revenue_gbp": 24113.93,
+      "active_invoices": 1013,
+      "avg_selling_price": 0.2304,
+      "cancellation_rate_pct": 1.4
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "net_units_sold": 96015,
+      "net_revenue_gbp": 180595.64,
+      "active_invoices": 3979,
+      "avg_selling_price": 1.8809,
+      "cancellation_rate_pct": 1.19
+    },
+    {
+      "stock_code": "21212",
+      "description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "net_units_sold": 93942,
+      "net_revenue_gbp": 51326.03,
+      "active_invoices": 3104,
+      "avg_selling_price": 0.5464,
+      "cancellation_rate_pct": 0.99
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "net_units_sold": 91113,
+      "net_revenue_gbp": 251875.83,
+      "active_invoices": 5432,
+      "avg_selling_price": 2.7644,
+      "cancellation_rate_pct": 3.81
+    },
+    {
+      "stock_code": "22197",
+      "description": "SMALL POPCORN HOLDER",
+      "net_units_sold": 87698,
+      "net_revenue_gbp": 78922.16,
+      "active_invoices": 2318,
+      "avg_selling_price": 0.8999,
+      "cancellation_rate_pct": 0.91
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "net_units_sold": 79612,
+      "net_revenue_gbp": 128621.39,
+      "active_invoices": 2800,
+      "avg_selling_price": 1.6156,
+      "cancellation_rate_pct": 0.59
+    },
+    {
+      "stock_code": "17003",
+      "description": "BROCADE RING PURSE",
+      "net_units_sold": 69630,
+      "net_revenue_gbp": 14611.11,
+      "active_invoices": 454,
+      "avg_selling_price": 0.2098,
+      "cancellation_rate_pct": 1.05
+    },
+    {
+      "stock_code": "21977",
+      "description": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "net_units_sold": 55843,
+      "net_revenue_gbp": 27961.83,
+      "active_invoices": 1984,
+      "avg_selling_price": 0.5007,
+      "cancellation_rate_pct": 0.39
+    },
+    {
+      "stock_code": "84991",
+      "description": "60 TEATIME FAIRY CAKE CASES",
+      "net_units_sold": 53702,
+      "net_revenue_gbp": 26862.04,
+      "active_invoices": 2119,
+      "avg_selling_price": 0.5002,
+      "cancellation_rate_pct": 0.6
+    },
+    {
+      "stock_code": "15036",
+      "description": "ASSORTED COLOURS SILK FAN",
+      "net_units_sold": 43355,
+      "net_revenue_gbp": 32332.0,
+      "active_invoices": 981,
+      "avg_selling_price": 0.7458,
+      "cancellation_rate_pct": 2.07
+    }
+  ],
+  "top_10_by_revenue": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "net_units_sold": 25036,
+      "net_revenue_gbp": 314132.62,
+      "active_invoices": 3794,
+      "avg_selling_price": 12.5472,
+      "cancellation_rate_pct": 5.45
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "net_units_sold": 91113,
+      "net_revenue_gbp": 251875.83,
+      "active_invoices": 5432,
+      "avg_selling_price": 2.7644,
+      "cancellation_rate_pct": 3.81
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "net_units_sold": 96015,
+      "net_revenue_gbp": 180595.64,
+      "active_invoices": 3979,
+      "avg_selling_price": 1.8809,
+      "cancellation_rate_pct": 1.19
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "net_units_sold": 27925,
+      "net_revenue_gbp": 147121.03,
+      "active_invoices": 2660,
+      "avg_selling_price": 5.2684,
+      "cancellation_rate_pct": 0.98
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "net_units_sold": 79612,
+      "net_revenue_gbp": 128621.39,
+      "active_invoices": 2800,
+      "avg_selling_price": 1.6156,
+      "cancellation_rate_pct": 0.59
+    },
+    {
+      "stock_code": "22086",
+      "description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+      "net_units_sold": 34616,
+      "net_revenue_gbp": 116556.49,
+      "active_invoices": 2006,
+      "avg_selling_price": 3.3671,
+      "cancellation_rate_pct": 1.33
+    },
+    {
+      "stock_code": "79321",
+      "description": "CHILLI LIGHTS",
+      "net_units_sold": 15719,
+      "net_revenue_gbp": 80003.58,
+      "active_invoices": 1129,
+      "avg_selling_price": 5.0896,
+      "cancellation_rate_pct": 0.77
+    },
+    {
+      "stock_code": "22197",
+      "description": "SMALL POPCORN HOLDER",
+      "net_units_sold": 87698,
+      "net_revenue_gbp": 78922.16,
+      "active_invoices": 2318,
+      "avg_selling_price": 0.8999,
+      "cancellation_rate_pct": 0.91
+    },
+    {
+      "stock_code": "22386",
+      "description": "JUMBO BAG PINK POLKADOT",
+      "net_units_sold": 38956,
+      "net_revenue_gbp": 75458.11,
+      "active_invoices": 2234,
+      "avg_selling_price": 1.937,
+      "cancellation_rate_pct": 1.22
+    },
+    {
+      "stock_code": "20725",
+      "description": "LUNCH BAG RED RETROSPOT",
+      "net_units_sold": 39409,
+      "net_revenue_gbp": 69761.89,
+      "active_invoices": 3039,
+      "avg_selling_price": 1.7702,
+      "cancellation_rate_pct": 2.25
+    }
+  ],
+  "top_10_by_frequency": [
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "net_units_sold": 91113,
+      "net_revenue_gbp": 251875.83,
+      "active_invoices": 5432,
+      "avg_selling_price": 2.7644,
+      "cancellation_rate_pct": 3.81
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "net_units_sold": 96015,
+      "net_revenue_gbp": 180595.64,
+      "active_invoices": 3979,
+      "avg_selling_price": 1.8809,
+      "cancellation_rate_pct": 1.19
+    },
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "net_units_sold": 25036,
+      "net_revenue_gbp": 314132.62,
+      "active_invoices": 3794,
+      "avg_selling_price": 12.5472,
+      "cancellation_rate_pct": 5.45
+    },
+    {
+      "stock_code": "21212",
+      "description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "net_units_sold": 93942,
+      "net_revenue_gbp": 51326.03,
+      "active_invoices": 3104,
+      "avg_selling_price": 0.5464,
+      "cancellation_rate_pct": 0.99
+    },
+    {
+      "stock_code": "20725",
+      "description": "LUNCH BAG RED RETROSPOT",
+      "net_units_sold": 39409,
+      "net_revenue_gbp": 69761.89,
+      "active_invoices": 3039,
+      "avg_selling_price": 1.7702,
+      "cancellation_rate_pct": 2.25
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "net_units_sold": 79612,
+      "net_revenue_gbp": 128621.39,
+      "active_invoices": 2800,
+      "avg_selling_price": 1.6156,
+      "cancellation_rate_pct": 0.59
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "net_units_sold": 27925,
+      "net_revenue_gbp": 147121.03,
+      "active_invoices": 2660,
+      "avg_selling_price": 5.2684,
+      "cancellation_rate_pct": 0.98
+    },
+    {
+      "stock_code": "21232",
+      "description": "STRAWBERRY CERAMIC TRINKET BOX",
+      "net_units_sold": 37208,
+      "net_revenue_gbp": 48383.29,
+      "active_invoices": 2422,
+      "avg_selling_price": 1.3003,
+      "cancellation_rate_pct": 2.08
+    },
+    {
+      "stock_code": "22383",
+      "description": "LUNCH BAG SUKI DESIGN",
+      "net_units_sold": 24880,
+      "net_revenue_gbp": 42981.65,
+      "active_invoices": 2389,
+      "avg_selling_price": 1.7276,
+      "cancellation_rate_pct": 0.71
+    },
+    {
+      "stock_code": "20727",
+      "description": "LUNCH BAG BLACK SKULL.",
+      "net_units_sold": 25480,
+      "net_revenue_gbp": 43897.37,
+      "active_invoices": 2340,
+      "avg_selling_price": 1.7228,
+      "cancellation_rate_pct": 4.49
+    }
+  ],
+  "least_selling_active": [
+    {
+      "stock_code": "35930",
+      "description": "PINK HEART CHRISTMAS DECORATION",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 0.38,
+      "active_invoices": 1,
+      "avg_selling_price": 0.38,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "20721",
+      "description": "OWLS CHARLOTTE BAG",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 0.85,
+      "active_invoices": 1,
+      "avg_selling_price": 0.85,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "84845A",
+      "description": "HOLLYHOCK SQUARE HANDY TIN",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.25,
+      "active_invoices": 1,
+      "avg_selling_price": 1.25,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "35976B",
+      "description": "WHITE SCANDINAVIAN HEART CHRISTMAS",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.25,
+      "active_invoices": 1,
+      "avg_selling_price": 1.25,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "35950",
+      "description": "FOLKART HEART CHRISTMAS DECORATIONS",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.25,
+      "active_invoices": 1,
+      "avg_selling_price": 1.25,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "23664",
+      "description": "FLOWER SHOP DESIGN MUG",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.65,
+      "active_invoices": 1,
+      "avg_selling_price": 1.65,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "72796C",
+      "description": "S/3 ROSE GARDEN SCENT SQU CANDLE",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.65,
+      "active_invoices": 1,
+      "avg_selling_price": 1.65,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "85024A",
+      "description": "CRYSTAL SMALL JEWELLED PHOTOFRAME",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.65,
+      "active_invoices": 1,
+      "avg_selling_price": 1.65,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "21585",
+      "description": "SWALLOW SMALL TUBE MATCHES",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.65,
+      "active_invoices": 1,
+      "avg_selling_price": 1.65,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "72754D",
+      "description": "F FAIRY POTPOURRI CUSHIONS SUMMER",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.69,
+      "active_invoices": 1,
+      "avg_selling_price": 1.69,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "30086C",
+      "description": "ASSORTED FRUIT STRAWS",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.7,
+      "active_invoices": 1,
+      "avg_selling_price": 1.7,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "20737",
+      "description": "RED MINI TAPE MEASURE",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.7,
+      "active_invoices": 1,
+      "avg_selling_price": 1.7,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "46138D",
+      "description": "GREEN CHENILLE SHAGGY C/COVER",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.95,
+      "active_invoices": 1,
+      "avg_selling_price": 1.95,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "35945",
+      "description": "GOLD CHRISTMAS STOCKING DECORATION",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.95,
+      "active_invoices": 1,
+      "avg_selling_price": 1.95,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "84814A",
+      "description": "HEXAGONAL CRYSTAL PERFUME BOTTLE",
+      "net_units_sold": 1,
+      "net_revenue_gbp": 1.95,
+      "active_invoices": 1,
+      "avg_selling_price": 1.95,
+      "cancellation_rate_pct": 0.0
+    }
+  ],
+  "high_revenue_low_volume": [
+    {
+      "stock_code": "22655",
+      "description": "VINTAGE RED KITCHEN CABINET",
+      "net_units_sold": 65,
+      "net_revenue_gbp": 10620.0,
+      "active_invoices": 45,
+      "avg_selling_price": 163.3846,
+      "cancellation_rate_pct": 14.47
+    },
+    {
+      "stock_code": "21781",
+      "description": "MA CAMPAGNE CUTLERY BOX",
+      "net_units_sold": 611,
+      "net_revenue_gbp": 9525.12,
+      "active_invoices": 352,
+      "avg_selling_price": 15.5894,
+      "cancellation_rate_pct": 6.72
+    },
+    {
+      "stock_code": "22839",
+      "description": "3 TIER CAKE TIN GREEN AND CREAM",
+      "net_units_sold": 565,
+      "net_revenue_gbp": 8764.07,
+      "active_invoices": 252,
+      "avg_selling_price": 15.5116,
+      "cancellation_rate_pct": 2.42
+    },
+    {
+      "stock_code": "85067",
+      "description": "CREAM SWEETHEART WALL CABINET",
+      "net_units_sold": 487,
+      "net_revenue_gbp": 8033.44,
+      "active_invoices": 167,
+      "avg_selling_price": 16.4958,
+      "cancellation_rate_pct": 1.81
+    },
+    {
+      "stock_code": "21769",
+      "description": "VINTAGE POST OFFICE CABINET",
+      "net_units_sold": 120,
+      "net_revenue_gbp": 7715.02,
+      "active_invoices": 46,
+      "avg_selling_price": 64.2918,
+      "cancellation_rate_pct": 2.44
+    },
+    {
+      "stock_code": "22504",
+      "description": "CABIN BAG VINTAGE RETROSPOT",
+      "net_units_sold": 355,
+      "net_revenue_gbp": 7707.18,
+      "active_invoices": 112,
+      "avg_selling_price": 21.7104,
+      "cancellation_rate_pct": 3.01
+    },
+    {
+      "stock_code": "23007",
+      "description": "SPACEBOY BABY GIFT SET",
+      "net_units_sold": 492,
+      "net_revenue_gbp": 7640.05,
+      "active_invoices": 180,
+      "avg_selling_price": 15.5286,
+      "cancellation_rate_pct": 1.2
+    },
+    {
+      "stock_code": "21737",
+      "description": "SET 3 WICKER LOG BASKETS",
+      "net_units_sold": 398,
+      "net_revenue_gbp": 7362.66,
+      "active_invoices": 164,
+      "avg_selling_price": 18.4991,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "22282",
+      "description": "12 EGG HOUSE PAINTED WOOD",
+      "net_units_sold": 559,
+      "net_revenue_gbp": 7279.19,
+      "active_invoices": 215,
+      "avg_selling_price": 13.0218,
+      "cancellation_rate_pct": 0.36
+    },
+    {
+      "stock_code": "21361",
+      "description": "LOVE LARGE WOOD LETTERS",
+      "net_units_sold": 542,
+      "net_revenue_gbp": 7183.24,
+      "active_invoices": 276,
+      "avg_selling_price": 13.2532,
+      "cancellation_rate_pct": 2.52
+    },
+    {
+      "stock_code": "85065",
+      "description": "CREAM SWEETHEART TRAYS",
+      "net_units_sold": 586,
+      "net_revenue_gbp": 7172.14,
+      "active_invoices": 252,
+      "avg_selling_price": 12.2391,
+      "cancellation_rate_pct": 5.48
+    },
+    {
+      "stock_code": "22656",
+      "description": "VINTAGE BLUE KITCHEN CABINET",
+      "net_units_sold": 35,
+      "net_revenue_gbp": 7020.0,
+      "active_invoices": 29,
+      "avg_selling_price": 200.5714,
+      "cancellation_rate_pct": 22.22
+    },
+    {
+      "stock_code": "21768",
+      "description": "WALL MOUNTED VINTAGE ORGANISER",
+      "net_units_sold": 496,
+      "net_revenue_gbp": 6741.14,
+      "active_invoices": 162,
+      "avg_selling_price": 13.591,
+      "cancellation_rate_pct": 0.2
+    },
+    {
+      "stock_code": "23008",
+      "description": "DOLLY GIRL BABY GIFT SET",
+      "net_units_sold": 426,
+      "net_revenue_gbp": 6602.96,
+      "active_invoices": 130,
+      "avg_selling_price": 15.4999,
+      "cancellation_rate_pct": 1.62
+    },
+    {
+      "stock_code": "47502",
+      "description": "POLKADOT CUTLERY 24 PCS IN TRAY",
+      "net_units_sold": 613,
+      "net_revenue_gbp": 6575.9,
+      "active_invoices": 77,
+      "avg_selling_price": 10.7274,
+      "cancellation_rate_pct": 4.22
+    }
+  ],
+  "high_volume_low_revenue": [
+    {
+      "stock_code": "84077",
+      "description": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+      "net_units_sold": 104651,
+      "net_revenue_gbp": 24113.93,
+      "active_invoices": 1013,
+      "avg_selling_price": 0.2304,
+      "cancellation_rate_pct": 1.4
+    },
+    {
+      "stock_code": "21212",
+      "description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "net_units_sold": 93942,
+      "net_revenue_gbp": 51326.03,
+      "active_invoices": 3104,
+      "avg_selling_price": 0.5464,
+      "cancellation_rate_pct": 0.99
+    },
+    {
+      "stock_code": "22197",
+      "description": "SMALL POPCORN HOLDER",
+      "net_units_sold": 87698,
+      "net_revenue_gbp": 78922.16,
+      "active_invoices": 2318,
+      "avg_selling_price": 0.8999,
+      "cancellation_rate_pct": 0.91
+    },
+    {
+      "stock_code": "17003",
+      "description": "BROCADE RING PURSE",
+      "net_units_sold": 69630,
+      "net_revenue_gbp": 14611.11,
+      "active_invoices": 454,
+      "avg_selling_price": 0.2098,
+      "cancellation_rate_pct": 1.05
+    },
+    {
+      "stock_code": "21977",
+      "description": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "net_units_sold": 55843,
+      "net_revenue_gbp": 27961.83,
+      "active_invoices": 1984,
+      "avg_selling_price": 0.5007,
+      "cancellation_rate_pct": 0.39
+    },
+    {
+      "stock_code": "84991",
+      "description": "60 TEATIME FAIRY CAKE CASES",
+      "net_units_sold": 53702,
+      "net_revenue_gbp": 26862.04,
+      "active_invoices": 2119,
+      "avg_selling_price": 0.5002,
+      "cancellation_rate_pct": 0.6
+    },
+    {
+      "stock_code": "15036",
+      "description": "ASSORTED COLOURS SILK FAN",
+      "net_units_sold": 43355,
+      "net_revenue_gbp": 32332.0,
+      "active_invoices": 981,
+      "avg_selling_price": 0.7458,
+      "cancellation_rate_pct": 2.07
+    },
+    {
+      "stock_code": "22492",
+      "description": "MINI PAINT SET VINTAGE",
+      "net_units_sold": 43265,
+      "net_revenue_gbp": 27634.94,
+      "active_invoices": 724,
+      "avg_selling_price": 0.6387,
+      "cancellation_rate_pct": 0.65
+    },
+    {
+      "stock_code": "21213",
+      "description": "PACK OF 72 SKULL CAKE CASES",
+      "net_units_sold": 40174,
+      "net_revenue_gbp": 21341.81,
+      "active_invoices": 1479,
+      "avg_selling_price": 0.5312,
+      "cancellation_rate_pct": 0.22
+    },
+    {
+      "stock_code": "84755",
+      "description": "COLOUR GLASS T-LIGHT HOLDER HANGING",
+      "net_units_sold": 39725,
+      "net_revenue_gbp": 24798.73,
+      "active_invoices": 1250,
+      "avg_selling_price": 0.6243,
+      "cancellation_rate_pct": 1.77
+    },
+    {
+      "stock_code": "22616",
+      "description": "PACK OF 12 LONDON TISSUES",
+      "net_units_sold": 39075,
+      "net_revenue_gbp": 12438.08,
+      "active_invoices": 823,
+      "avg_selling_price": 0.3183,
+      "cancellation_rate_pct": 0.18
+    },
+    {
+      "stock_code": "84568",
+      "description": "GIRLS ALPHABET IRON ON PATCHES",
+      "net_units_sold": 36777,
+      "net_revenue_gbp": 7727.98,
+      "active_invoices": 308,
+      "avg_selling_price": 0.2101,
+      "cancellation_rate_pct": 0.78
+    },
+    {
+      "stock_code": "84992",
+      "description": "72 SWEETHEART FAIRY CAKE CASES",
+      "net_units_sold": 34387,
+      "net_revenue_gbp": 17070.35,
+      "active_invoices": 1455,
+      "avg_selling_price": 0.4964,
+      "cancellation_rate_pct": 1.18
+    },
+    {
+      "stock_code": "71459",
+      "description": "HANGING JAM JAR T-LIGHT HOLDER",
+      "net_units_sold": 32670,
+      "net_revenue_gbp": 26488.96,
+      "active_invoices": 1013,
+      "avg_selling_price": 0.8108,
+      "cancellation_rate_pct": 0.97
+    },
+    {
+      "stock_code": "22952",
+      "description": "60 CAKE CASES VINTAGE CHRISTMAS",
+      "net_units_sold": 32436,
+      "net_revenue_gbp": 18998.85,
+      "active_invoices": 1140,
+      "avg_selling_price": 0.5857,
+      "cancellation_rate_pct": 1.67
+    }
+  ],
+  "behaviour_kpis": {
+    "overall_unit_cancellation_rate_pct": 4.02,
+    "products_with_any_cancellation": 2668,
+    "products_with_zero_cancellation": 2056,
+    "total_cancelled_units": 450259,
+    "total_cancelled_revenue_gbp": 730653.14,
+    "mean_sku_repeat_buyer_pct": 15.34,
+    "median_sku_repeat_buyer_pct": 14.29,
+    "established_skus_ge_6m": 3735,
+    "steady_demand_skus_cv_lt_0_75": 1215,
+    "seasonal_demand_skus_cv_0_75_to_1_5": 1929,
+    "lumpy_demand_skus_cv_ge_1_5": 591,
+    "skus_with_bulk_orders_ge_100_units": 2034
+  },
+  "unusual_quantity_products": [
+    {
+      "stock_code": "23166",
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "median_line_qty": 8.0,
+      "max_line_qty": 74215,
+      "max_to_median_qty_ratio": 9276.88,
+      "net_units_sold": 3539,
+      "cancellation_rate_pct": 95.46
+    },
+    {
+      "stock_code": "37410",
+      "description": "BLACK AND WHITE PAISLEY FLOWER MUG",
+      "median_line_qty": 6.0,
+      "max_line_qty": 19152,
+      "max_to_median_qty_ratio": 3192.0,
+      "net_units_sold": 25701,
+      "cancellation_rate_pct": 0.02
+    },
+    {
+      "stock_code": "21099",
+      "description": "SET/6 STRAWBERRY PAPER CUPS",
+      "median_line_qty": 3.0,
+      "max_line_qty": 12960,
+      "max_to_median_qty_ratio": 4320.0,
+      "net_units_sold": 13194,
+      "cancellation_rate_pct": 0.72
+    },
+    {
+      "stock_code": "21091",
+      "description": "SET/6 WOODLAND PAPER PLATES",
+      "median_line_qty": 5.0,
+      "max_line_qty": 12960,
+      "max_to_median_qty_ratio": 2592.0,
+      "net_units_sold": 13700,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "21085",
+      "description": "SET/6 WOODLAND PAPER CUPS",
+      "median_line_qty": 4.0,
+      "max_line_qty": 12744,
+      "max_to_median_qty_ratio": 3186.0,
+      "net_units_sold": 13731,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "21092",
+      "description": "SET/6 STRAWBERRY PAPER PLATES",
+      "median_line_qty": 5.0,
+      "max_line_qty": 12480,
+      "max_to_median_qty_ratio": 2496.0,
+      "net_units_sold": 12846,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "21982",
+      "description": "PACK OF 12 SUKI TISSUES",
+      "median_line_qty": 12.0,
+      "max_line_qty": 10000,
+      "max_to_median_qty_ratio": 833.33,
+      "net_units_sold": 32050,
+      "cancellation_rate_pct": 0.11
+    },
+    {
+      "stock_code": "21980",
+      "description": "PACK OF 12 RED RETROSPOT TISSUES",
+      "median_line_qty": 12.0,
+      "max_line_qty": 10000,
+      "max_to_median_qty_ratio": 833.33,
+      "net_units_sold": 31181,
+      "cancellation_rate_pct": 0.5
+    },
+    {
+      "stock_code": "21981",
+      "description": "PACK OF 12 WOODLAND TISSUES",
+      "median_line_qty": 12.0,
+      "max_line_qty": 10000,
+      "max_to_median_qty_ratio": 833.33,
+      "net_units_sold": 26173,
+      "cancellation_rate_pct": 0.12
+    },
+    {
+      "stock_code": "21984",
+      "description": "PACK OF 12 PINK PAISLEY TISSUES",
+      "median_line_qty": 12.0,
+      "max_line_qty": 10000,
+      "max_to_median_qty_ratio": 833.33,
+      "net_units_sold": 25291,
+      "cancellation_rate_pct": 0.24
+    },
+    {
+      "stock_code": "85220",
+      "description": "SMALL FAIRY CAKE FRIDGE MAGNETS",
+      "median_line_qty": 240.0,
+      "max_line_qty": 9456,
+      "max_to_median_qty_ratio": 39.4,
+      "net_units_sold": 9732,
+      "cancellation_rate_pct": 20.46
+    },
+    {
+      "stock_code": "84347",
+      "description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+      "median_line_qty": 6.0,
+      "max_line_qty": 9360,
+      "max_to_median_qty_ratio": 1560.0,
+      "net_units_sold": 22042,
+      "cancellation_rate_pct": 29.82
+    },
+    {
+      "stock_code": "20993",
+      "description": "JAZZ HEARTS MEMO PAD",
+      "median_line_qty": 8.5,
+      "max_line_qty": 9312,
+      "max_to_median_qty_ratio": 1095.53,
+      "net_units_sold": 10967,
+      "cancellation_rate_pct": 0.0
+    },
+    {
+      "stock_code": "21088",
+      "description": "SET/6 FRUIT SALAD PAPER CUPS",
+      "median_line_qty": 8.0,
+      "max_line_qty": 7128,
+      "max_to_median_qty_ratio": 891.0,
+      "net_units_sold": 9475,
+      "cancellation_rate_pct": 42.97
+    },
+    {
+      "stock_code": "17003",
+      "description": "BROCADE RING PURSE",
+      "median_line_qty": 36.0,
+      "max_line_qty": 7128,
+      "max_to_median_qty_ratio": 198.0,
+      "net_units_sold": 69630,
+      "cancellation_rate_pct": 1.05
+    }
+  ],
+  "top_cancelled_by_units": [
+    {
+      "stock_code": "23843",
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "gross_units_sold": 80995,
+      "cancelled_units": 80995,
+      "net_units_sold": 0,
+      "cancellation_rate_pct": 100.0,
+      "cancelled_revenue_gbp": 168469.6
+    },
+    {
+      "stock_code": "23166",
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "gross_units_sold": 78033,
+      "cancelled_units": 74494,
+      "net_units_sold": 3539,
+      "cancellation_rate_pct": 95.46,
+      "cancelled_revenue_gbp": 77479.64
+    },
+    {
+      "stock_code": "84347",
+      "description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+      "gross_units_sold": 31409,
+      "cancelled_units": 9367,
+      "net_units_sold": 22042,
+      "cancellation_rate_pct": 29.82,
+      "cancelled_revenue_gbp": 15835.8
+    },
+    {
+      "stock_code": "21088",
+      "description": "SET/6 FRUIT SALAD PAPER CUPS",
+      "gross_units_sold": 16615,
+      "cancelled_units": 7140,
+      "net_units_sold": 9475,
+      "cancellation_rate_pct": 42.97,
+      "cancelled_revenue_gbp": 572.52
+    },
+    {
+      "stock_code": "21096",
+      "description": "SET/6 FRUIT SALAD PAPER PLATES",
+      "gross_units_sold": 15919,
+      "cancelled_units": 7008,
+      "net_units_sold": 8911,
+      "cancellation_rate_pct": 44.02,
+      "cancelled_revenue_gbp": 911.04
+    },
+    {
+      "stock_code": "16047",
+      "description": "POP ART PEN CASE & PENS",
+      "gross_units_sold": 10612,
+      "cancelled_units": 5184,
+      "net_units_sold": 5428,
+      "cancellation_rate_pct": 48.85,
+      "cancelled_revenue_gbp": 414.72
+    },
+    {
+      "stock_code": "85110",
+      "description": "BLACK SILVER FLOWER T-LIGHT HOLDER",
+      "gross_units_sold": 11520,
+      "cancelled_units": 5040,
+      "net_units_sold": 6480,
+      "cancellation_rate_pct": 43.75,
+      "cancelled_revenue_gbp": 387.36
+    },
+    {
+      "stock_code": "37340",
+      "description": "MULTICOLOUR SPRING FLOWER MUG",
+      "gross_units_sold": 13665,
+      "cancelled_units": 4996,
+      "net_units_sold": 8669,
+      "cancellation_rate_pct": 36.56,
+      "cancelled_revenue_gbp": 501.22
+    },
+    {
+      "stock_code": "16046",
+      "description": "TEATIME PEN CASE & PENS",
+      "gross_units_sold": 10056,
+      "cancelled_units": 4608,
+      "net_units_sold": 5448,
+      "cancellation_rate_pct": 45.82,
+      "cancelled_revenue_gbp": 368.64
+    },
+    {
+      "stock_code": "85160A",
+      "description": "WHITE BIRD GARDEN DESIGN MUG",
+      "gross_units_sold": 8824,
+      "cancelled_units": 4320,
+      "net_units_sold": 4504,
+      "cancellation_rate_pct": 48.96,
+      "cancelled_revenue_gbp": 561.6
+    },
+    {
+      "stock_code": "85184D",
+      "description": "S/4 BLUE ROUND DECOUPAGE BOXES",
+      "gross_units_sold": 8312,
+      "cancelled_units": 3940,
+      "net_units_sold": 4372,
+      "cancellation_rate_pct": 47.4,
+      "cancelled_revenue_gbp": 1664.92
+    },
+    {
+      "stock_code": "16162L",
+      "description": "THE KING GIFT BAG",
+      "gross_units_sold": 8101,
+      "cancelled_units": 3744,
+      "net_units_sold": 4357,
+      "cancellation_rate_pct": 46.22,
+      "cancelled_revenue_gbp": 187.2
+    },
+    {
+      "stock_code": "21392",
+      "description": "RED SPOTTY PUDDING BOWL",
+      "gross_units_sold": 7545,
+      "cancelled_units": 3650,
+      "net_units_sold": 3895,
+      "cancellation_rate_pct": 48.38,
+      "cancelled_revenue_gbp": 478.44
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "gross_units_sold": 94719,
+      "cancelled_units": 3606,
+      "net_units_sold": 91113,
+      "cancellation_rate_pct": 3.81,
+      "cancelled_revenue_gbp": 9292.9
+    },
+    {
+      "stock_code": "21108",
+      "description": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+      "gross_units_sold": 12962,
+      "cancelled_units": 3150,
+      "net_units_sold": 9812,
+      "cancellation_rate_pct": 24.3,
+      "cancelled_revenue_gbp": 6591.42
+    }
+  ],
+  "high_cancellation_rate_products": [
+    {
+      "stock_code": "23843",
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "gross_units_sold": 80995,
+      "cancelled_units": 80995,
+      "net_units_sold": 0,
+      "cancellation_rate_pct": 100.0,
+      "cancelled_revenue_gbp": 168469.6
+    },
+    {
+      "stock_code": "20715",
+      "description": "LITTLE FLOWER SHOPPER BAG",
+      "gross_units_sold": 400,
+      "cancelled_units": 400,
+      "net_units_sold": 0,
+      "cancellation_rate_pct": 100.0,
+      "cancelled_revenue_gbp": 424.0
+    },
+    {
+      "stock_code": "23166",
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "gross_units_sold": 78033,
+      "cancelled_units": 74494,
+      "net_units_sold": 3539,
+      "cancellation_rate_pct": 95.46,
+      "cancelled_revenue_gbp": 77479.64
+    },
+    {
+      "stock_code": "72045D",
+      "description": "ROSES ON BLUE TEACUP CANDLE",
+      "gross_units_sold": 539,
+      "cancelled_units": 504,
+      "net_units_sold": 35,
+      "cancellation_rate_pct": 93.51,
+      "cancelled_revenue_gbp": 851.76
+    },
+    {
+      "stock_code": "21950",
+      "description": "SET OF 6 DOTS CHOPSTICKS",
+      "gross_units_sold": 211,
+      "cancelled_units": 180,
+      "net_units_sold": 31,
+      "cancellation_rate_pct": 85.31,
+      "cancelled_revenue_gbp": 190.8
+    },
+    {
+      "stock_code": "23113",
+      "description": "PANTRY CHOPPING BOARD",
+      "gross_units_sold": 1154,
+      "cancelled_units": 946,
+      "net_units_sold": 208,
+      "cancellation_rate_pct": 81.98,
+      "cancelled_revenue_gbp": 4803.06
+    },
+    {
+      "stock_code": "20952",
+      "description": "PORCELAIN CHERUB BELL SMALL",
+      "gross_units_sold": 329,
+      "cancelled_units": 248,
+      "net_units_sold": 81,
+      "cancellation_rate_pct": 75.38,
+      "cancelled_revenue_gbp": 104.16
+    },
+    {
+      "stock_code": "84601A",
+      "description": "NEW BAROQUE IVORY CUSHION COVER",
+      "gross_units_sold": 260,
+      "cancelled_units": 150,
+      "net_units_sold": 110,
+      "cancellation_rate_pct": 57.69,
+      "cancelled_revenue_gbp": 382.5
+    },
+    {
+      "stock_code": "84919",
+      "description": "BLUE CUSHION COVER WITH FLOWER",
+      "gross_units_sold": 291,
+      "cancelled_units": 166,
+      "net_units_sold": 125,
+      "cancellation_rate_pct": 57.04,
+      "cancelled_revenue_gbp": 993.7
+    },
+    {
+      "stock_code": "23055",
+      "description": "IVORY CHANDELIER T-LIGHT HOLDER",
+      "gross_units_sold": 657,
+      "cancelled_units": 336,
+      "net_units_sold": 321,
+      "cancellation_rate_pct": 51.14,
+      "cancelled_revenue_gbp": 594.72
+    },
+    {
+      "stock_code": "23056",
+      "description": "FLOWERS CHANDELIER T-LIGHT HOLDER",
+      "gross_units_sold": 963,
+      "cancelled_units": 483,
+      "net_units_sold": 480,
+      "cancellation_rate_pct": 50.16,
+      "cancelled_revenue_gbp": 829.47
+    },
+    {
+      "stock_code": "84493",
+      "description": "BLUE/PINK NEST STRIPE BOX",
+      "gross_units_sold": 1142,
+      "cancelled_units": 567,
+      "net_units_sold": 575,
+      "cancellation_rate_pct": 49.65,
+      "cancelled_revenue_gbp": 45.36
+    },
+    {
+      "stock_code": "84924F",
+      "description": "PSYCHEDELIC METAL SIGN CALENDAR",
+      "gross_units_sold": 975,
+      "cancelled_units": 480,
+      "net_units_sold": 495,
+      "cancellation_rate_pct": 49.23,
+      "cancelled_revenue_gbp": 120.0
+    },
+    {
+      "stock_code": "10123G",
+      "description": "ARMY CAMO WRAPPING TAPE",
+      "gross_units_sold": 2251,
+      "cancelled_units": 1104,
+      "net_units_sold": 1147,
+      "cancellation_rate_pct": 49.04,
+      "cancelled_revenue_gbp": 66.24
+    },
+    {
+      "stock_code": "85160A",
+      "description": "WHITE BIRD GARDEN DESIGN MUG",
+      "gross_units_sold": 8824,
+      "cancelled_units": 4320,
+      "net_units_sold": 4504,
+      "cancellation_rate_pct": 48.96,
+      "cancelled_revenue_gbp": 561.6
+    }
+  ],
+  "frequently_bought_together": [
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "22386",
+      "description_b": "JUMBO BAG PINK POLKADOT",
+      "co_occurrence_invoices": 1411,
+      "support_pct": 3.597,
+      "confidence_a_to_b_pct": 35.46,
+      "confidence_b_to_a_pct": 63.16,
+      "lift": 6.23
+    },
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "21931",
+      "description_b": "JUMBO STORAGE BAG SUKI",
+      "co_occurrence_invoices": 1315,
+      "support_pct": 3.352,
+      "confidence_a_to_b_pct": 33.05,
+      "confidence_b_to_a_pct": 56.8,
+      "lift": 5.6
+    },
+    {
+      "stock_code_a": "85123A",
+      "description_a": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "stock_code_b": "21733",
+      "description_b": "RED HANGING HEART T-LIGHT HOLDER",
+      "co_occurrence_invoices": 1235,
+      "support_pct": 3.149,
+      "confidence_a_to_b_pct": 22.74,
+      "confidence_b_to_a_pct": 70.49,
+      "lift": 5.09
+    },
+    {
+      "stock_code_a": "20725",
+      "description_a": "LUNCH BAG RED RETROSPOT",
+      "stock_code_b": "20727",
+      "description_b": "LUNCH BAG BLACK SKULL.",
+      "co_occurrence_invoices": 1195,
+      "support_pct": 3.047,
+      "confidence_a_to_b_pct": 39.32,
+      "confidence_b_to_a_pct": 51.07,
+      "lift": 6.59
+    },
+    {
+      "stock_code_a": "84991",
+      "description_a": "60 TEATIME FAIRY CAKE CASES",
+      "stock_code_b": "21212",
+      "description_b": "PACK OF 72 RETROSPOT CAKE CASES",
+      "co_occurrence_invoices": 1188,
+      "support_pct": 3.029,
+      "confidence_a_to_b_pct": 56.06,
+      "confidence_b_to_a_pct": 38.27,
+      "lift": 7.08
+    },
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "85099F",
+      "description_b": "JUMBO BAG STRAWBERRY",
+      "co_occurrence_invoices": 1173,
+      "support_pct": 2.99,
+      "confidence_a_to_b_pct": 29.48,
+      "confidence_b_to_a_pct": 63.44,
+      "lift": 6.25
+    },
+    {
+      "stock_code_a": "20725",
+      "description_a": "LUNCH BAG RED RETROSPOT",
+      "stock_code_b": "22383",
+      "description_b": "LUNCH BAG SUKI DESIGN",
+      "co_occurrence_invoices": 1170,
+      "support_pct": 2.983,
+      "confidence_a_to_b_pct": 38.5,
+      "confidence_b_to_a_pct": 48.97,
+      "lift": 6.32
+    },
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "22411",
+      "description_b": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "co_occurrence_invoices": 1154,
+      "support_pct": 2.942,
+      "confidence_a_to_b_pct": 29.0,
+      "confidence_b_to_a_pct": 52.91,
+      "lift": 5.22
+    },
+    {
+      "stock_code_a": "20725",
+      "description_a": "LUNCH BAG RED RETROSPOT",
+      "stock_code_b": "22384",
+      "description_b": "LUNCH BAG PINK POLKADOT",
+      "co_occurrence_invoices": 1146,
+      "support_pct": 2.922,
+      "confidence_a_to_b_pct": 37.71,
+      "confidence_b_to_a_pct": 54.7,
+      "lift": 7.06
+    },
+    {
+      "stock_code_a": "21977",
+      "description_a": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "stock_code_b": "21212",
+      "description_b": "PACK OF 72 RETROSPOT CAKE CASES",
+      "co_occurrence_invoices": 1107,
+      "support_pct": 2.822,
+      "confidence_a_to_b_pct": 55.8,
+      "confidence_b_to_a_pct": 35.66,
+      "lift": 7.05
+    },
+    {
+      "stock_code_a": "82494L",
+      "description_a": "WOODEN FRAME ANTIQUE WHITE",
+      "stock_code_b": "82482",
+      "description_b": "WOODEN PICTURE FRAME WHITE FINISH",
+      "co_occurrence_invoices": 1104,
+      "support_pct": 2.815,
+      "confidence_a_to_b_pct": 53.93,
+      "confidence_b_to_a_pct": 55.39,
+      "lift": 10.61
+    },
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "85099C",
+      "description_b": "JUMBO BAG BAROQUE BLACK WHITE",
+      "co_occurrence_invoices": 1101,
+      "support_pct": 2.807,
+      "confidence_a_to_b_pct": 27.67,
+      "confidence_b_to_a_pct": 58.88,
+      "lift": 5.8
+    },
+    {
+      "stock_code_a": "21232",
+      "description_a": "STRAWBERRY CERAMIC TRINKET BOX",
+      "stock_code_b": "21231",
+      "description_b": "SWEETHEART CERAMIC TRINKET BOX",
+      "co_occurrence_invoices": 1100,
+      "support_pct": 2.804,
+      "confidence_a_to_b_pct": 45.42,
+      "confidence_b_to_a_pct": 74.63,
+      "lift": 12.09
+    },
+    {
+      "stock_code_a": "85099B",
+      "description_a": "JUMBO BAG RED RETROSPOT",
+      "stock_code_b": "20725",
+      "description_b": "LUNCH BAG RED RETROSPOT",
+      "co_occurrence_invoices": 1092,
+      "support_pct": 2.784,
+      "confidence_a_to_b_pct": 27.44,
+      "confidence_b_to_a_pct": 35.93,
+      "lift": 3.54
+    },
+    {
+      "stock_code_a": "22356",
+      "description_a": "CHARLOTTE BAG PINK POLKADOT",
+      "stock_code_b": "20724",
+      "description_b": "RED RETROSPOT CHARLOTTE BAG",
+      "co_occurrence_invoices": 1070,
+      "support_pct": 2.728,
+      "confidence_a_to_b_pct": 68.02,
+      "confidence_b_to_a_pct": 52.87,
+      "lift": 13.18
+    },
+    {
+      "stock_code_a": "20725",
+      "description_a": "LUNCH BAG RED RETROSPOT",
+      "stock_code_b": "20728",
+      "description_b": "LUNCH BAG CARS BLUE",
+      "co_occurrence_invoices": 1040,
+      "support_pct": 2.651,
+      "confidence_a_to_b_pct": 34.22,
+      "confidence_b_to_a_pct": 50.56,
+      "lift": 6.53
+    },
+    {
+      "stock_code_a": "20725",
+      "description_a": "LUNCH BAG RED RETROSPOT",
+      "stock_code_b": "20726",
+      "description_b": "LUNCH BAG WOODLAND",
+      "co_occurrence_invoices": 1023,
+      "support_pct": 2.608,
+      "confidence_a_to_b_pct": 33.66,
+      "confidence_b_to_a_pct": 53.28,
+      "lift": 6.88
+    },
+    {
+      "stock_code_a": "22697",
+      "description_a": "GREEN REGENCY TEACUP AND SAUCER",
+      "stock_code_b": "22699",
+      "description_b": "ROSES REGENCY TEACUP AND SAUCER",
+      "co_occurrence_invoices": 1022,
+      "support_pct": 2.605,
+      "confidence_a_to_b_pct": 76.15,
+      "confidence_b_to_a_pct": 72.43,
+      "lift": 21.17
+    },
+    {
+      "stock_code_a": "22383",
+      "description_a": "LUNCH BAG SUKI DESIGN",
+      "stock_code_b": "22382",
+      "description_b": "LUNCH BAG SPACEBOY DESIGN",
+      "co_occurrence_invoices": 1017,
+      "support_pct": 2.593,
+      "confidence_a_to_b_pct": 42.57,
+      "confidence_b_to_a_pct": 47.41,
+      "lift": 7.78
+    },
+    {
+      "stock_code_a": "20727",
+      "description_a": "LUNCH BAG BLACK SKULL.",
+      "stock_code_b": "22383",
+      "description_b": "LUNCH BAG SUKI DESIGN",
+      "co_occurrence_invoices": 1004,
+      "support_pct": 2.56,
+      "confidence_a_to_b_pct": 42.91,
+      "confidence_b_to_a_pct": 42.03,
+      "lift": 7.04
+    }
+  ],
+  "top_2011_growth_skus": [
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 66664.82,
+      "yoy_rev_change_gbp": 66664.82,
+      "rank_2010": 3950,
+      "rank_2011": 5,
+      "rank_shift": 3945
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "rev_2010_gbp": 49450.89,
+      "rev_2011_gbp": 97077.44,
+      "yoy_rev_change_gbp": 47626.55,
+      "rank_2010": 6,
+      "rank_2011": 2,
+      "rank_shift": 4
+    },
+    {
+      "stock_code": "23298",
+      "description": "SPOTTY BUNTING",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 42674.08,
+      "yoy_rev_change_gbp": 42674.08,
+      "rank_2010": 3950,
+      "rank_2011": 10,
+      "rank_shift": 3940
+    },
+    {
+      "stock_code": "23203",
+      "description": "JUMBO BAG VINTAGE DOILY",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 40961.04,
+      "yoy_rev_change_gbp": 40961.04,
+      "rank_2010": 3950,
+      "rank_2011": 11,
+      "rank_shift": 3939
+    },
+    {
+      "stock_code": "23284",
+      "description": "DOORMAT KEEP CALM AND COME IN",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 36532.39,
+      "yoy_rev_change_gbp": 36532.39,
+      "rank_2010": 3950,
+      "rank_2011": 13,
+      "rank_shift": 3937
+    },
+    {
+      "stock_code": "22720",
+      "description": "SET OF 3 CAKE TINS PANTRY DESIGN",
+      "rev_2010_gbp": 1392.82,
+      "rev_2011_gbp": 35990.22,
+      "yoy_rev_change_gbp": 34597.4,
+      "rank_2010": 1284,
+      "rank_2011": 14,
+      "rank_shift": 1270
+    },
+    {
+      "stock_code": "23245",
+      "description": "SET OF 3 REGENCY CAKE TINS",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 30702.65,
+      "yoy_rev_change_gbp": 30702.65,
+      "rank_2010": 3950,
+      "rank_2011": 20,
+      "rank_shift": 3930
+    },
+    {
+      "stock_code": "22960",
+      "description": "JAM MAKING SET WITH JARS",
+      "rev_2010_gbp": 3863.01,
+      "rev_2011_gbp": 33523.85,
+      "yoy_rev_change_gbp": 29660.84,
+      "rank_2010": 596,
+      "rank_2011": 17,
+      "rank_shift": 579
+    },
+    {
+      "stock_code": "23199",
+      "description": "JUMBO BAG APPLES",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 29141.44,
+      "yoy_rev_change_gbp": 29141.44,
+      "rank_2010": 3950,
+      "rank_2011": 21,
+      "rank_shift": 3929
+    },
+    {
+      "stock_code": "23355",
+      "description": "HOT WATER BOTTLE KEEP CALM",
+      "rev_2010_gbp": 0.0,
+      "rev_2011_gbp": 28500.4,
+      "yoy_rev_change_gbp": 28500.4,
+      "rank_2010": 3950,
+      "rank_2011": 25,
+      "rank_shift": 3925
+    }
+  ],
+  "top_q4_seasonal_skus": [
+    {
+      "stock_code": "23581",
+      "description": "JUMBO BAG PAISLEY PARK",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 4898.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23582",
+      "description": "VINTAGE DOILY JUMBO BAG RED",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 4681.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23583",
+      "description": "LUNCH BAG PAISLEY PARK",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 3375.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23571",
+      "description": "TRADITIONAL NAUGHTS & CROSSES",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 2841.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23570",
+      "description": "TRADITIONAL PICK UP STICKS GAME",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 2772.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23497",
+      "description": "CLASSIC CHROME BICYCLE BELL",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 2546.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23552",
+      "description": "BICYCLE PUNCTURE REPAIR KIT",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 1863.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23382",
+      "description": "BOX OF 6 CHRISTMAS CAKE DECORATIONS",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 1858.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23501",
+      "description": "KEY RING BASEBALL BOOT UNION JACK",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 1821.0,
+      "q4_unit_share_pct": 100.0
+    },
+    {
+      "stock_code": "23480",
+      "description": "MINI LIGHTS WOODLAND MUSHROOMS",
+      "non_q4_units": 0.0,
+      "q4_peak_units": 1778.0,
+      "q4_unit_share_pct": 100.0
+    }
+  ],
+  "top_international_skus": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "uk_revenue_gbp": 264240.37,
+      "intl_revenue_gbp": 49892.25,
+      "intl_rev_share_pct": 15.88
+    },
+    {
+      "stock_code": "22326",
+      "description": "ROUND SNACK BOXES SET OF4 WOODLAND",
+      "uk_revenue_gbp": 12706.84,
+      "intl_revenue_gbp": 31382.75,
+      "intl_rev_share_pct": 71.18
+    },
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "uk_revenue_gbp": 37802.39,
+      "intl_revenue_gbp": 28862.43,
+      "intl_rev_share_pct": 43.29
+    },
+    {
+      "stock_code": "21731",
+      "description": "RED TOADSTOOL LED NIGHT LIGHT",
+      "uk_revenue_gbp": 24902.79,
+      "intl_revenue_gbp": 21994.75,
+      "intl_rev_share_pct": 46.9
+    },
+    {
+      "stock_code": "22629",
+      "description": "SPACEBOY LUNCH BOX",
+      "uk_revenue_gbp": 16905.7,
+      "intl_revenue_gbp": 20923.95,
+      "intl_rev_share_pct": 55.31
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "uk_revenue_gbp": 231861.28,
+      "intl_revenue_gbp": 20014.55,
+      "intl_rev_share_pct": 7.95
+    },
+    {
+      "stock_code": "22328",
+      "description": "ROUND SNACK BOXES SET OF 4 FRUITS",
+      "uk_revenue_gbp": 15240.06,
+      "intl_revenue_gbp": 19141.4,
+      "intl_rev_share_pct": 55.67
+    },
+    {
+      "stock_code": "22630",
+      "description": "DOLLY GIRL LUNCH BOX",
+      "uk_revenue_gbp": 14162.38,
+      "intl_revenue_gbp": 18769.05,
+      "intl_rev_share_pct": 56.99
+    },
+    {
+      "stock_code": "84997D",
+      "description": "PINK 3 PIECE MINI DOTS CUTLERY SET",
+      "uk_revenue_gbp": 24236.56,
+      "intl_revenue_gbp": 18574.71,
+      "intl_rev_share_pct": 43.39
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "uk_revenue_gbp": 164140.26,
+      "intl_revenue_gbp": 16455.38,
+      "intl_rev_share_pct": 9.11
+    }
+  ],
+  "top_sku_by_country": [
+    {
+      "country": "United Kingdom",
+      "country_total_rev_gbp": 16150415.459999999,
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "country_sku_units": 20669,
+      "country_sku_rev_gbp": 264240.37,
+      "top_sku_country_share_pct": 1.64
+    },
+    {
+      "country": "Ireland",
+      "country_total_rev_gbp": 604586.45,
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "country_sku_units": 1265,
+      "country_sku_rev_gbp": 14528.55,
+      "top_sku_country_share_pct": 2.4
+    },
+    {
+      "country": "Netherlands",
+      "country_total_rev_gbp": 545778.88,
+      "stock_code": "22326",
+      "description": "ROUND SNACK BOXES SET OF4 WOODLAND",
+      "country_sku_units": 5210,
+      "country_sku_rev_gbp": 13315.1,
+      "top_sku_country_share_pct": 2.44
+    },
+    {
+      "country": "Germany",
+      "country_total_rev_gbp": 375004.02999999997,
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "country_sku_units": 1110,
+      "country_sku_rev_gbp": 12379.5,
+      "top_sku_country_share_pct": 3.3
+    },
+    {
+      "country": "France",
+      "country_total_rev_gbp": 294463.42,
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "country_sku_units": 4023,
+      "country_sku_rev_gbp": 7275.12,
+      "top_sku_country_share_pct": 2.47
+    },
+    {
+      "country": "Australia",
+      "country_total_rev_gbp": 166528.5,
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "country_sku_units": 1884,
+      "country_sku_rev_gbp": 3375.84,
+      "top_sku_country_share_pct": 2.03
+    },
+    {
+      "country": "Switzerland",
+      "country_total_rev_gbp": 92922.56,
+      "stock_code": "22326",
+      "description": "ROUND SNACK BOXES SET OF4 WOODLAND",
+      "country_sku_units": 731,
+      "country_sku_rev_gbp": 1983.65,
+      "top_sku_country_share_pct": 2.13
+    },
+    {
+      "country": "Spain",
+      "country_total_rev_gbp": 84833.16,
+      "stock_code": "84997D",
+      "description": "PINK 3 PIECE MINI DOTS CUTLERY SET",
+      "country_sku_units": 1737,
+      "country_sku_rev_gbp": 6154.47,
+      "top_sku_country_share_pct": 7.25
+    },
+    {
+      "country": "Sweden",
+      "country_total_rev_gbp": 84359.87,
+      "stock_code": "22492",
+      "description": "MINI PAINT SET VINTAGE",
+      "country_sku_units": 4248,
+      "country_sku_rev_gbp": 2761.2,
+      "top_sku_country_share_pct": 3.27
+    },
+    {
+      "country": "Denmark",
+      "country_total_rev_gbp": 63423.19,
+      "stock_code": "85220",
+      "description": "SMALL FAIRY CAKE FRIDGE MAGNETS",
+      "country_sku_units": 9456,
+      "country_sku_rev_gbp": 2836.8,
+      "top_sku_country_share_pct": 4.47
+    }
+  ],
+  "documented_observations": [
+    "1. Catalog Breadth & Pareto Revenue Skew: Across 4,724 unique stock codes (4,715 with net positive sales and 9 100% cancelled), the top 20% of active SKUs generate 77.74% of net revenue. Revenue leader is 'REGENCY CAKESTAND 3 TIER' (22423) at \u00a3314,132.62, while volume leader is 'WORLD WAR 2 GLIDERS ASSTD DESIGNS' (84077) with 104,651 net units.",
+    "2. Volume\u2013Price Segmentation (Big-Ticket vs. Traffic Drivers): Sales volume correlates strongly with net revenue (Spearman rho=0.8440), yet distinct merchandising archetypes emerge: 15 sampled High-Revenue / Low-Volume SKUs (e.g., 'VINTAGE RED KITCHEN CABINET' at ASP \u00a3163.38) drive high margin per unit, whereas High-Volume / Low-Revenue SKUs (e.g., 'WORLD WAR 2 GLIDERS ASSTD DESIGNS' at ASP \u00a30.23) act as high-frequency basket builders.",
+    "3. Cancellations & Bulk Order Distortions: Overall unit cancellation rate is 4.02% (450,259 units / \u00a3730,653.14 offset across 2,668 SKUs). Furthermore, 2,034 SKUs recorded single-line orders >= 100 units, confirming wholesale bulk purchasing alongside standard retail orders.",
+    "4. Market Basket Co-Occurrence & Cross-Sell Affinity: Strongest co-purchased pair is 'JUMBO BAG RED RETROSPOT' (85099B) + 'JUMBO BAG PINK POLKADOT' (22386), appearing together in 1,411 invoices (support=3.60%, lift=6.23x).",
+    "5. Period Seasonality & International Export Demand: International markets generate substantial demand for hero SKUs led by 'REGENCY CAKESTAND 3 TIER' (22423) at \u00a349,892.25 export revenue (15.9% of its global sales), while Q4 holiday months (Oct\u2013Dec) drive sharp seasonal surges."
+  ]
+}
