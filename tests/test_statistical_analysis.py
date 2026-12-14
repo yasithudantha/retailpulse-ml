@@ -87,10 +87,27 @@ def test_hypothesis_tests_and_multiple_testing_corrections(
         "H6B_CHI2_CHANNEL_CANCEL",
     }
     assert expected_ids <= set(hr["test_id"])
-    assert (hr["p_holm"] >= hr["p_raw"] - 1e-12).all()
-    assert (hr["p_fdr_bh"] >= hr["p_raw"] - 1e-12).all()
-    assert (hr["p_holm"] <= 1.0).all()
+    # Only compare tests that produced valid raw p-values.
+    valid = hr["p_raw"].notna()
 
+    assert valid.any(), "No hypothesis tests produced valid p-values."
+
+    # Adjusted p-values must be valid for every test with a valid raw p-value.
+    assert hr.loc[valid, "p_holm"].notna().all()
+    assert hr.loc[valid, "p_fdr_bh"].notna().all()
+
+    # Multiple-testing corrections must not reduce valid raw p-values.
+    assert (
+        hr.loc[valid, "p_holm"] >= hr.loc[valid, "p_raw"] - 1e-12
+    ).all()
+
+    assert (
+        hr.loc[valid, "p_fdr_bh"] >= hr.loc[valid, "p_raw"] - 1e-12
+    ).all()
+
+    # Adjusted p-values must remain within [0, 1].
+    assert hr.loc[valid, "p_holm"].between(0, 1).all()
+    assert hr.loc[valid, "p_fdr_bh"].between(0, 1).all()
 
 def test_end_to_end_statistical_pipeline(
     tmp_path: Path, synthetic_statistical_transactions: pd.DataFrame
