@@ -1029,6 +1029,22 @@ def generate_product_observations(
     top_qty = perf["top_10_by_quantity"].iloc[0]
     hr_lv = perf["high_revenue_low_volume"]
     hv_lr = perf["high_volume_low_revenue"]
+
+        # Safely handle empty product segments (especially in small test datasets)
+    hr_lv_example = (
+        f"'{hr_lv.iloc[0]['description']}' at ASP "
+        f"£{hr_lv.iloc[0]['avg_selling_price']:.2f}"
+        if not hr_lv.empty
+        else "no qualifying products found"
+    )
+
+    hv_lr_example = (
+        f"'{hv_lr.iloc[0]['description']}' at ASP "
+        f"£{hv_lr.iloc[0]['avg_selling_price']:.2f}"
+        if not hv_lr.empty
+        else "no qualifying products found"
+    )
+
     pairs = behav["frequently_bought_together"]
 
     obs = [
@@ -1040,11 +1056,14 @@ def generate_product_observations(
             f"while volume leader is '{top_qty['description']}' ({top_qty['stock_code']}) with {int(top_qty['net_units_sold']):,} net units."
         ),
         (
-            f"2. Volume–Price Segmentation (Big-Ticket vs. Traffic Drivers): Sales volume correlates strongly with net revenue "
-            f"(Spearman rho={pk['volume_revenue_spearman_rho']:.4f}), yet distinct merchandising archetypes emerge: "
-            f"{len(hr_lv)} sampled High-Revenue / Low-Volume SKUs (e.g., '{hr_lv.iloc[0]['description']}' at ASP "
-            f"£{hr_lv.iloc[0]['avg_selling_price']:.2f}) drive high margin per unit, whereas High-Volume / Low-Revenue SKUs "
-            f"(e.g., '{hv_lr.iloc[0]['description']}' at ASP £{hv_lr.iloc[0]['avg_selling_price']:.2f}) act as high-frequency basket builders."
+            f"2. Volume–Price Segmentation (Big-Ticket vs. Traffic Drivers): "
+            f"Sales volume correlates strongly with net revenue "
+            f"(Spearman rho={pk['volume_revenue_spearman_rho']:.4f}), "
+            f"yet distinct merchandising archetypes emerge: "
+            f"{len(hr_lv)} sampled High-Revenue / Low-Volume SKUs "
+            f"(e.g., {hr_lv_example}) represent higher-revenue, lower-volume products, "
+            f"whereas High-Volume / Low-Revenue SKUs "
+            f"(e.g., {hv_lr_example}) represent high-volume, lower-revenue products."
         ),
         (
             f"3. Cancellations & Bulk Order Distortions: Overall unit cancellation rate is {bk['overall_unit_cancellation_rate_pct']:.2f}% "

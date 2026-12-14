@@ -1,6 +1,6 @@
 # Sprint 03 (Part 3) — Product Performance, Purchasing Behaviour & Basket Affinity Report
 
-- **Generated (UTC):** `2026-12-14T09:40:32.319335+00:00`
+- **Generated (UTC):** `2026-12-14T09:44:22.912427+00:00`
 
 ## 1. Product Catalog & Performance KPIs
 
@@ -64,7 +64,7 @@
 ## 5. Documented Product Analysis Observations
 
 - 1. Catalog Breadth & Pareto Revenue Skew: Across 4,724 unique stock codes (4,715 with net positive sales and 9 100% cancelled), the top 20% of active SKUs generate 77.74% of net revenue. Revenue leader is 'REGENCY CAKESTAND 3 TIER' (22423) at £314,132.62, while volume leader is 'WORLD WAR 2 GLIDERS ASSTD DESIGNS' (84077) with 104,651 net units.
-- 2. Volume–Price Segmentation (Big-Ticket vs. Traffic Drivers): Sales volume correlates strongly with net revenue (Spearman rho=0.8440), yet distinct merchandising archetypes emerge: 15 sampled High-Revenue / Low-Volume SKUs (e.g., 'VINTAGE RED KITCHEN CABINET' at ASP £163.38) drive high margin per unit, whereas High-Volume / Low-Revenue SKUs (e.g., 'WORLD WAR 2 GLIDERS ASSTD DESIGNS' at ASP £0.23) act as high-frequency basket builders.
+- 2. Volume–Price Segmentation (Big-Ticket vs. Traffic Drivers): Sales volume correlates strongly with net revenue (Spearman rho=0.8440), yet distinct merchandising archetypes emerge: 15 sampled High-Revenue / Low-Volume SKUs (e.g., 'VINTAGE RED KITCHEN CABINET' at ASP £163.38) represent higher-revenue, lower-volume products, whereas High-Volume / Low-Revenue SKUs (e.g., 'WORLD WAR 2 GLIDERS ASSTD DESIGNS' at ASP £0.23) represent high-volume, lower-revenue products.
 - 3. Cancellations & Bulk Order Distortions: Overall unit cancellation rate is 4.02% (450,259 units / £730,653.14 offset across 2,668 SKUs). Furthermore, 2,034 SKUs recorded single-line orders >= 100 units, confirming wholesale bulk purchasing alongside standard retail orders.
 - 4. Market Basket Co-Occurrence & Cross-Sell Affinity: Strongest co-purchased pair is 'JUMBO BAG RED RETROSPOT' (85099B) + 'JUMBO BAG PINK POLKADOT' (22386), appearing together in 1,411 invoices (support=3.60%, lift=6.23x).
 - 5. Period Seasonality & International Export Demand: International markets generate substantial demand for hero SKUs led by 'REGENCY CAKESTAND 3 TIER' (22423) at £49,892.25 export revenue (15.9% of its global sales), while Q4 holiday months (Oct–Dec) drive sharp seasonal surges.
