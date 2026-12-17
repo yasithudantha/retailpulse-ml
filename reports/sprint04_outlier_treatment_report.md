@@ -1,6 +1,6 @@
 # Sprint 04 (Part 02) — Outlier Treatment Strategy & Empirical Comparison Report
 
-- **Generated (UTC):** `2026-12-15T09:35:29.117940+00:00`
+- **Generated (UTC):** `2026-12-17T04:59:17.756306+00:00`
 - **Core Policy:** **Zero destructive deletion** of genuine B2B wholesale bulk transactions or negative/cancelled return records. Original raw values are preserved side-by-side with `log1p`, two-sided Winsorized `[P01, P99]`, and IQR-capped representations.
 
 ## 1. Record Separation & Routing Taxonomy (Genuine Business Events vs. Operational Anomalies)

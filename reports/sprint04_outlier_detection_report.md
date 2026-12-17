@@ -1,6 +1,6 @@
 # Sprint 04 (Part 01) — Statistical Outlier Detection & Feature Investigation Report
 
-- **Generated (UTC):** `2026-12-15T09:19:57.689632+00:00`
+- **Generated (UTC):** `2026-12-17T04:58:58.637523+00:00`
 - **Active Merchandise/Service Lines Evaluated:** `996,662`
 - **Extreme Line-Item Revenue Fence (`Q3 + 3.0 × IQR`):** `£58.41`
 
