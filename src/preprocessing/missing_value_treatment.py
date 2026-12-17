@@ -536,14 +536,26 @@ def plot_imputation_distribution_impact(
     return fig
 
 
+
 def plot_retailpulse_customerid_and_sku_policy(
     tx_treated: pd.DataFrame,
     summary_stats: dict[str, Any],
     save_path: str | Path | None = None,
 ) -> plt.Figure:
-    """Chart 4: RetailPulse CustomerID Segmentation & Dual-Granularity Retention Policy."""
+    """
+    Chart 4: RetailPulse CustomerID Segmentation & Dual-Granularity Retention Policy.
+
+    Shows:
+      - Transaction rows retained for identified and unidentified customers.
+      - Revenue contribution from both customer segments.
+    """
     sns.set_theme(style="whitegrid", context="notebook")
-    active = tx_treated[(~tx_treated["is_non_merchandise"]) & (tx_treated["net_quantity_raw"] > 0)]
+
+    active = tx_treated[
+        (~tx_treated["is_non_merchandise"])
+        & (tx_treated["net_quantity_raw"] > 0)
+    ].copy()
+
     seg_summary = (
         active.groupby("customer_id_segment", as_index=False)
         .agg(
@@ -553,43 +565,141 @@ def plot_retailpulse_customerid_and_sku_policy(
         .sort_values("net_revenue_gbp", ascending=False)
     )
 
-    fig, axes = plt.subplots(1, 2, figsize=(16.5, 5.8))
+    # Create a fixed-size figure.
+    fig, axes = plt.subplots(
+        1,
+        2,
+        figsize=(14, 5.5),
+        constrained_layout=True,
+    )
+
     fig.suptitle(
-        "Sprint 04 (Part 03) — RetailPulse Missing CustomerID Dual-Granularity Handling Policy",
-        fontsize=14,
+        "Sprint 04 (Part 03) — RetailPulse Missing CustomerID "
+        "Dual-Granularity Handling Policy",
+        fontsize=13,
         fontweight="bold",
     )
 
-    labels = seg_summary["customer_id_segment"].tolist()
-    colors = ["#2563EB", "#F59E0B"][: len(labels)]
+    if seg_summary.empty:
+        for ax in axes:
+            ax.text(
+                0.5,
+                0.5,
+                "No active transaction records available",
+                ha="center",
+                va="center",
+                transform=ax.transAxes,
+            )
+            ax.set_axis_off()
 
-    # Left: Transaction Rows Retained
-    b1 = axes[0].bar(labels, seg_summary["tx_rows"], color=colors, width=0.46)
-    axes[0].yaxis.set_major_formatter(mticker.StrMethodFormatter("{x:,.0f}"))
-    axes[0].set_title("Transaction-Level Analysis: 100% of Rows Retained", fontweight="bold")
-    axes[0].set_ylabel("Active Transaction Lines")
-    for bar in b1:
-        h = bar.get_height()
-        axes[0].text(bar.get_x() + bar.get_width() / 2, h + 8000, f"{h:,.0f}", ha="center", va="bottom", fontweight="bold")
-    axes[0].set_ylim(0, seg_summary["tx_rows"].max() * 1.18)
+    else:
+        labels = seg_summary["customer_id_segment"].tolist()
 
-    # Right: Revenue Contribution (£)
-    b2 = axes[1].bar(labels, seg_summary["net_revenue_gbp"], color=colors, width=0.46)
-    axes[1].yaxis.set_major_formatter(mticker.StrMethodFormatter("£{x:,.0f}"))
-    axes[1].set_title("Revenue Attribution (Customer Models Use Identified Only)", fontweight="bold")
-    axes[1].set_ylabel("Net Merchandise Revenue (£)")
-    for bar in b2:
-        h = bar.get_height()
-        axes[1].text(bar.get_x() + bar.get_width() / 2, h + 250000, f"£{h:,.0f}", ha="center", va="bottom", fontweight="bold")
-    axes[1].set_ylim(0, seg_summary["net_revenue_gbp"].max() * 1.18)
+        color_map = {
+            "IDENTIFIED_ACCOUNT": "#2563EB",
+            "UNIDENTIFIED_GUEST": "#F59E0B",
+        }
+        colors = [
+            color_map.get(label, "#0D9488")
+            for label in labels
+        ]
 
-    fig.subplots_adjust(wspace=0.26, top=0.87)
+        # -------------------------------------------------
+        # Left: Transaction rows retained
+        # -------------------------------------------------
+        bars1 = axes[0].bar(
+            labels,
+            seg_summary["tx_rows"],
+            color=colors,
+            width=0.46,
+        )
+
+        axes[0].set_title(
+            "Transaction-Level Analysis: Records Retained",
+            fontweight="bold",
+        )
+        axes[0].set_ylabel("Active Transaction Lines")
+        axes[0].yaxis.set_major_formatter(
+            mticker.StrMethodFormatter("{x:,.0f}")
+        )
+
+        axes[0].tick_params(axis="x", labelrotation=12)
+
+        for bar in bars1:
+            height = bar.get_height()
+
+            axes[0].annotate(
+                f"{height:,.0f}",
+                xy=(
+                    bar.get_x() + bar.get_width() / 2,
+                    height,
+                ),
+                xytext=(0, 5),
+                textcoords="offset points",
+                ha="center",
+                va="bottom",
+                fontsize=9,
+                fontweight="bold",
+            )
+
+        axes[0].margins(y=0.20)
+
+        # -------------------------------------------------
+        # Right: Revenue contribution
+        # -------------------------------------------------
+        bars2 = axes[1].bar(
+            labels,
+            seg_summary["net_revenue_gbp"],
+            color=colors,
+            width=0.46,
+        )
+
+        axes[1].set_title(
+            "Revenue Attribution: Identified & Guest Transactions",
+            fontweight="bold",
+        )
+        axes[1].set_ylabel("Net Merchandise Revenue (£)")
+        axes[1].yaxis.set_major_formatter(
+            mticker.StrMethodFormatter("£{x:,.0f}")
+        )
+
+        axes[1].tick_params(axis="x", labelrotation=12)
+
+        for bar in bars2:
+            height = bar.get_height()
+
+            axes[1].annotate(
+                f"£{height:,.0f}",
+                xy=(
+                    bar.get_x() + bar.get_width() / 2,
+                    height,
+                ),
+                xytext=(0, 5),
+                textcoords="offset points",
+                ha="center",
+                va="bottom",
+                fontsize=9,
+                fontweight="bold",
+            )
+
+        axes[1].margins(y=0.20)
+
+    # -------------------------------------------------
+    # Save using fixed figure dimensions.
+    # Do not use bbox_inches="tight" here.
+    # -------------------------------------------------
     if save_path is not None:
         out = Path(save_path)
         out.parent.mkdir(parents=True, exist_ok=True)
-        fig.savefig(out, dpi=180, bbox_inches="tight")
-    return fig
 
+        fig.savefig(
+            out,
+            dpi=120,
+            format="png",
+            bbox_inches=None,
+        )
+
+    return fig
 
 def render_missing_value_report(
     audit_df: pd.DataFrame,

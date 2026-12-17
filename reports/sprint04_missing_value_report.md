@@ -1,6 +1,6 @@
 # Sprint 04 (Part 03) — Missing-Value Investigation, Imputation Experiments & RetailPulse Handling Report
 
-- **Generated (UTC):** `2026-12-17T05:09:11.202594+00:00`
+- **Generated (UTC):** `2026-12-17T05:14:01.475511+00:00`
 - **Total Transaction Records Retained:** `1,003,340` (`100.00%` retained for transaction-level analytics)
 - **Identified Customer Records:** `776,579` rows across `5,839` distinct accounts
 - **Unidentified Guest Checkout Records (`CustomerID` Missing):** `226,761` rows (`22.60%`, `£2,575,278.90` net revenue)
