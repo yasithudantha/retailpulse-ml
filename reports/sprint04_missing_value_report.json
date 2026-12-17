@@ -1,0 +1,495 @@
+{
+  "generated_at_utc": "2026-12-17T05:09:11.199516+00:00",
+  "retailpulse_missing_summary": {
+    "total_transaction_rows_retained": 1003340,
+    "identified_customer_rows": 776579,
+    "unidentified_guest_rows": 226761,
+    "unidentified_guest_rows_pct": 22.6,
+    "unidentified_guest_revenue_gbp": 2575278.9,
+    "unique_identified_customers": 5839,
+    "canonical_stock_code_dictionary_size": 4724,
+    "residual_missing_descriptions_found": 0,
+    "descriptions_recovered_via_stock_code": 0,
+    "descriptions_labeled_unmapped_sku": 0,
+    "stock_code_recovery_validation_rate_pct": 100.0,
+    "mode_imputation_corruption_example": {
+      "mode_customer_id": 17841,
+      "fabricated_rows_merged_if_mode_imputed": 226761,
+      "fabricated_revenue_added_if_mode_imputed_gbp": 2575278.9
+    }
+  },
+  "missing_value_audit": [
+    {
+      "column_name": "customer_id",
+      "feature_group": "Numerical",
+      "dtype": "Int64",
+      "true_null_count": 226761,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 226761,
+      "effective_missing_pct": 22.6006,
+      "severity_tier": "High Missingness (>= 10%)"
+    },
+    {
+      "column_name": "cancelled_qty",
+      "feature_group": "Numerical",
+      "dtype": "int64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "country",
+      "feature_group": "Categorical / Identifier",
+      "dtype": "string",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "description",
+      "feature_group": "Categorical / Identifier",
+      "dtype": "str",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "invoice_date",
+      "feature_group": "Datetime",
+      "dtype": "datetime64[us]",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "invoice_month",
+      "feature_group": "Numerical",
+      "dtype": "int32",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "invoice_no",
+      "feature_group": "Categorical / Identifier",
+      "dtype": "string",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "invoice_year",
+      "feature_group": "Numerical",
+      "dtype": "int32",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_b2b_bulk_outlier",
+      "feature_group": "Boolean Flag",
+      "dtype": "bool",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_cancellation",
+      "feature_group": "Boolean Flag",
+      "dtype": "boolean",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_extreme_price_outlier",
+      "feature_group": "Boolean Flag",
+      "dtype": "bool",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_fully_cancelled",
+      "feature_group": "Boolean Flag",
+      "dtype": "bool",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_non_merchandise",
+      "feature_group": "Boolean Flag",
+      "dtype": "bool",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "is_return_or_cancellation",
+      "feature_group": "Boolean Flag",
+      "dtype": "bool",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "line_total",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_revenue_iqr_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_revenue_log1p",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_revenue_p99_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_revenue_raw",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_revenue_winsorized",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_line_total",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity",
+      "feature_group": "Numerical",
+      "dtype": "int64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity_iqr_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity_log1p",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity_p99_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity_raw",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "net_quantity_winsorized",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "quantity",
+      "feature_group": "Numerical",
+      "dtype": "int64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "quantity_raw",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "stock_code",
+      "feature_group": "Categorical / Identifier",
+      "dtype": "str",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price_iqr_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price_log1p",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price_p99_capped",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price_raw",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    },
+    {
+      "column_name": "unit_price_winsorized",
+      "feature_group": "Numerical",
+      "dtype": "float64",
+      "true_null_count": 0,
+      "placeholder_missing_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "severity_tier": "Complete (0.00%)"
+    }
+  ],
+  "missingness_relationships": [
+    {
+      "dimension_segment": "Geography: United Kingdom (Domestic)",
+      "total_rows": 923569,
+      "missing_customer_id_rows": 223959,
+      "missing_customer_id_pct": 24.25,
+      "missing_segment_revenue_gbp": 2512245.87,
+      "share_of_segment_revenue_pct": 15.56
+    },
+    {
+      "dimension_segment": "Geography: International Export Markets",
+      "total_rows": 79771,
+      "missing_customer_id_rows": 2802,
+      "missing_customer_id_pct": 3.51,
+      "missing_segment_revenue_gbp": 63033.03,
+      "share_of_segment_revenue_pct": 2.28
+    },
+    {
+      "dimension_segment": "Order Type: Standard Positive Sales",
+      "total_rows": 987658,
+      "missing_customer_id_rows": 226761,
+      "missing_customer_id_pct": 22.96,
+      "missing_segment_revenue_gbp": 2575278.9,
+      "share_of_segment_revenue_pct": 13.85
+    },
+    {
+      "dimension_segment": "Order Type: Returns & Cancellations",
+      "total_rows": 15682,
+      "missing_customer_id_rows": 0,
+      "missing_customer_id_pct": 0.0,
+      "missing_segment_revenue_gbp": 0.0,
+      "share_of_segment_revenue_pct": 0.0
+    },
+    {
+      "dimension_segment": "Volume Tier: Standard Retail Lines",
+      "total_rows": 930757,
+      "missing_customer_id_rows": 221584,
+      "missing_customer_id_pct": 23.81,
+      "missing_segment_revenue_gbp": 1763968.08,
+      "share_of_segment_revenue_pct": 16.92
+    },
+    {
+      "dimension_segment": "Volume Tier: B2B Bulk Outlier Lines",
+      "total_rows": 72583,
+      "missing_customer_id_rows": 5177,
+      "missing_customer_id_pct": 7.13,
+      "missing_segment_revenue_gbp": 811310.82,
+      "share_of_segment_revenue_pct": 9.56
+    }
+  ],
+  "imputation_benchmark": [
+    {
+      "strategy": "0. Ground Truth (Complete Reference)",
+      "masked_mae": 0.0,
+      "masked_rmse": 0.0,
+      "resulting_mean": 3.3338,
+      "resulting_median": 2.1,
+      "resulting_sd": 3.9877,
+      "sd_retention_pct": 100.0,
+      "resulting_skewness": 8.54,
+      "ks_distribution_shift": 0.0,
+      "assessment": "Original unmasked empirical distribution."
+    },
+    {
+      "strategy": "1. Mean Imputation",
+      "masked_mae": 2.2748,
+      "masked_rmse": 3.1577,
+      "resulting_mean": 3.3451,
+      "resulting_median": 2.51,
+      "resulting_sd": 3.8655,
+      "sd_retention_pct": 96.93,
+      "resulting_skewness": 9.25,
+      "ks_distribution_shift": 0.0654,
+      "assessment": "Unbiased mean but distorted by right-tail prices and artificially shrinks SD."
+    },
+    {
+      "strategy": "2. Median Imputation",
+      "masked_mae": 2.0373,
+      "masked_rmse": 3.3512,
+      "resulting_mean": 3.2252,
+      "resulting_median": 2.1,
+      "resulting_sd": 3.8829,
+      "sd_retention_pct": 97.37,
+      "resulting_skewness": 9.22,
+      "ks_distribution_shift": 0.0477,
+      "assessment": "Preserves exact median but creates artificial point-mass spike and compresses variance."
+    },
+    {
+      "strategy": "3. Constant Imputation (0.0)",
+      "masked_mae": 3.2283,
+      "masked_rmse": 4.5144,
+      "resulting_mean": 3.0231,
+      "resulting_median": 1.95,
+      "resulting_sd": 3.9894,
+      "sd_retention_pct": 100.04,
+      "resulting_skewness": 8.6,
+      "ks_distribution_shift": 0.0963,
+      "assessment": "Introduces artificial zero-mass spike; severely distorts both mean and variance."
+    },
+    {
+      "strategy": "4. KNN Imputation (k=5, distance)",
+      "masked_mae": 0.0205,
+      "masked_rmse": 0.1818,
+      "resulting_mean": 3.3354,
+      "resulting_median": 2.1,
+      "resulting_sd": 3.9892,
+      "sd_retention_pct": 100.04,
+      "resulting_skewness": 8.53,
+      "ks_distribution_shift": 0.0021,
+      "assessment": "Lowest RMSE & minimal KS shift; leverages multivariate quantity/revenue structure."
+    }
+  ]
+}
