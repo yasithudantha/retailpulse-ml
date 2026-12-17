@@ -1,0 +1,234 @@
+{
+  "generated_at_utc": "2026-12-17T14:31:27.964554+00:00",
+  "sklearn_version": "1.9.1",
+  "joblib_version": "1.6.0",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.4.6",
+  "customer_split_policy": "80/20 stratified by monetary quartile (random_state=42)",
+  "transaction_split_policy": "Chronological 80/20 split (train max invoice_date=2011-09-09T16:13:00)",
+  "leakage_note": "Sprint 05 supervised CV must call build_*_preprocessing_pipeline() unfitted inside each training fold.",
+  "e2e_smoke_test": {
+    "passed": true,
+    "task": "High-Monetary median split sanity check",
+    "test_accuracy": 0.9914
+  },
+  "n_pipelines_saved": 7,
+  "all_pipelines_passed": true,
+  "pipelines": [
+    {
+      "name": "customer_linear_pipeline",
+      "filename": "customer_linear_pipeline.joblib",
+      "domain": "customer",
+      "purpose": "LogReg / SVM / Neural (Customer)",
+      "size_bytes": 2911,
+      "sha256_16": "281a57dbc55719d5",
+      "fit_rows": 4671,
+      "input_cols": [
+        "recency_days",
+        "purchase_frequency",
+        "monetary_value_gbp",
+        "aov_gbp",
+        "primary_country",
+        "last_weekday",
+        "last_month"
+      ],
+      "output_cols": 12,
+      "output_feature_names": [
+        "recency__recency_days",
+        "frequency__purchase_frequency",
+        "monetary__monetary_value_gbp",
+        "aov__aov_gbp",
+        "country__primary_country_France",
+        "country__primary_country_Germany",
+        "country__primary_country_United Kingdom",
+        "country__primary_country_infrequent_sklearn",
+        "weekday_cyc__last_weekday_sin",
+        "weekday_cyc__last_weekday_cos",
+        "month_cyc__last_month_sin",
+        "month_cyc__last_month_cos"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "customer_distance_pipeline",
+      "filename": "customer_distance_pipeline.joblib",
+      "domain": "customer",
+      "purpose": "KNN / Distance (Customer)",
+      "size_bytes": 2965,
+      "sha256_16": "6b45cfe42c1ee467",
+      "fit_rows": 4671,
+      "input_cols": [
+        "recency_days",
+        "purchase_frequency",
+        "monetary_value_gbp",
+        "aov_gbp",
+        "primary_country",
+        "last_weekday",
+        "last_month"
+      ],
+      "output_cols": 12,
+      "output_feature_names": [
+        "recency__recency_days",
+        "frequency__purchase_frequency",
+        "monetary__monetary_value_gbp",
+        "aov__aov_gbp",
+        "country__primary_country_France",
+        "country__primary_country_Germany",
+        "country__primary_country_United Kingdom",
+        "country__primary_country_infrequent_sklearn",
+        "weekday_cyc__last_weekday_sin",
+        "weekday_cyc__last_weekday_cos",
+        "month_cyc__last_month_sin",
+        "month_cyc__last_month_cos"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "customer_tree_pipeline",
+      "filename": "customer_tree_pipeline.joblib",
+      "domain": "customer",
+      "purpose": "RF / XGBoost / LightGBM (Customer)",
+      "size_bytes": 1822,
+      "sha256_16": "ce642e998350abee",
+      "fit_rows": 4671,
+      "input_cols": [
+        "recency_days",
+        "purchase_frequency",
+        "monetary_value_gbp",
+        "aov_gbp",
+        "primary_country",
+        "last_weekday",
+        "last_month"
+      ],
+      "output_cols": 7,
+      "output_feature_names": [
+        "numeric_raw__recency_days",
+        "numeric_raw__purchase_frequency",
+        "numeric_raw__monetary_value_gbp",
+        "numeric_raw__aov_gbp",
+        "country__primary_country_freq",
+        "temporal_raw__last_weekday",
+        "temporal_raw__last_month"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "customer_kmeans_magnitude_pipeline",
+      "filename": "customer_kmeans_magnitude_pipeline.joblib",
+      "domain": "customer",
+      "purpose": "K-Means Magnitude RFM",
+      "size_bytes": 1632,
+      "sha256_16": "d2e0ec97b77208b7",
+      "fit_rows": 4671,
+      "input_cols": [
+        "recency_days",
+        "purchase_frequency",
+        "monetary_value_gbp"
+      ],
+      "output_cols": 3,
+      "output_feature_names": [
+        "recency__recency_days",
+        "frequency__purchase_frequency",
+        "monetary__monetary_value_gbp"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "customer_kmeans_personas_pipeline",
+      "filename": "customer_kmeans_personas_pipeline.joblib",
+      "domain": "customer",
+      "purpose": "Spherical K-Means Personas (L2)",
+      "size_bytes": 1664,
+      "sha256_16": "a8f7e4995b2828fd",
+      "fit_rows": 4671,
+      "input_cols": [
+        "recency_days",
+        "purchase_frequency",
+        "monetary_value_gbp"
+      ],
+      "output_cols": 3,
+      "output_feature_names": [
+        "recency__recency_days",
+        "frequency__purchase_frequency",
+        "monetary__monetary_value_gbp"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "transaction_linear_pipeline",
+      "filename": "transaction_linear_pipeline.joblib",
+      "domain": "transaction",
+      "purpose": "LogReg / SVM / Neural (Transaction)",
+      "size_bytes": 3034,
+      "sha256_16": "23af9cca143e1ce4",
+      "fit_rows": 802672,
+      "input_cols": [
+        "net_quantity_raw",
+        "unit_price_raw",
+        "is_return_flag",
+        "is_non_merchandise",
+        "country_norm",
+        "fs_weekday",
+        "fs_month",
+        "fs_hour"
+      ],
+      "output_cols": 15,
+      "output_feature_names": [
+        "quantity__net_quantity_raw",
+        "unit_price__unit_price_raw",
+        "flags__is_return_flag",
+        "flags__is_non_merchandise",
+        "country__country_norm_France",
+        "country__country_norm_Germany",
+        "country__country_norm_Ireland",
+        "country__country_norm_United Kingdom",
+        "country__country_norm_infrequent_sklearn",
+        "weekday_cyc__fs_weekday_sin",
+        "weekday_cyc__fs_weekday_cos",
+        "month_cyc__fs_month_sin",
+        "month_cyc__fs_month_cos",
+        "hour_cyc__fs_hour_sin",
+        "hour_cyc__fs_hour_cos"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    },
+    {
+      "name": "transaction_tree_pipeline",
+      "filename": "transaction_tree_pipeline.joblib",
+      "domain": "transaction",
+      "purpose": "RF / XGBoost / LightGBM (Transaction)",
+      "size_bytes": 2183,
+      "sha256_16": "b09da8043c4ff581",
+      "fit_rows": 802672,
+      "input_cols": [
+        "net_quantity_raw",
+        "unit_price_raw",
+        "is_return_flag",
+        "is_non_merchandise",
+        "country_norm",
+        "fs_weekday",
+        "fs_month",
+        "fs_hour"
+      ],
+      "output_cols": 8,
+      "output_feature_names": [
+        "numeric_raw__net_quantity_raw",
+        "numeric_raw__unit_price_raw",
+        "flags__is_return_flag",
+        "flags__is_non_merchandise",
+        "country__country_norm_freq",
+        "temporal_raw__fs_weekday",
+        "temporal_raw__fs_month",
+        "temporal_raw__fs_hour"
+      ],
+      "roundtrip_max_delta": 0.0,
+      "all_checks_passed": true
+    }
+  ]
+}
