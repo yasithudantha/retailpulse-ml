@@ -44,7 +44,6 @@ Outputs:
 from __future__ import annotations
 
 import argparse
-from curses import raw
 import json
 import logging
 import sys
