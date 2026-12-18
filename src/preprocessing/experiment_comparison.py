@@ -273,31 +273,79 @@ def _matrix_normality_stats(Z_train: np.ndarray, n_num_cols: int) -> tuple[float
     )
 
 
+
 def _load_frozen_splits(processed_dir: Path) -> dict[str, dict[str, pd.DataFrame]]:
     split_dir = processed_dir / "splits"
-    req = [split_dir / f"task_{t}_split_{s}.parquet" for t in ("a", "b", "c") for s in ("train", "val", "test")]
-    if all(p.exists() for p in req):
+    split_names = ("train", "val", "test")
+
+    req = [
+        split_dir / f"task_{task}_split_{split}.parquet"
+        for task in ("a", "b", "c")
+        for split in split_names
+    ]
+
+    # Prefer the already-saved frozen Part 12 splits.
+    if all(path.exists() for path in req):
         return {
-            t: {s: pd.read_parquet(split_dir / f"task_{t}_split_{s}.parquet") for s in ("train", "val", "test")}
-            for t in ("a", "b", "c")
+            task: {
+                split: pd.read_parquet(
+                    split_dir / f"task_{task}_split_{split}.parquet"
+                )
+                for split in split_names
+            }
+            for task in ("a", "b", "c")
         }
-    logger.info("Frozen split parquets not found; regenerating via build_three_way_splits().")
+
+    logger.info(
+        "Frozen split parquets not found; regenerating via build_three_way_splits()."
+    )
+
     tx_df, cust_df = load_part10_datasets(processed_dir)
     raw = build_three_way_splits(tx_df, cust_df)
-    print("\nDEBUG: build_three_way_splits()")
-    print("Returned type:", type(raw))
 
-    if isinstance(raw, dict):
-        print("Returned keys:", list(raw.keys()))
+    if not isinstance(raw, dict):
+        raise TypeError(
+            "build_three_way_splits() must return a dictionary, "
+            f"but returned {type(raw).__name__}."
+        )
 
-        for key, value in raw.items():
-            print(f"\nKey: {key}")
-            print("Value type:", type(value))
+    task_key_map = {
+        "a": "task_a",
+        "b": "task_b",
+        "c": "task_c",
+    }
 
-            if isinstance(value, dict):
-                print("Nested keys:", list(value.keys()))
-    return {t: {s: raw[t][s] for s in ("train", "val", "test")} for t in ("a", "b", "c")}
+    missing_tasks = [
+        source_key
+        for source_key in task_key_map.values()
+        if source_key not in raw
+    ]
+    if missing_tasks:
+        raise KeyError(
+            f"Missing task split keys: {missing_tasks}. "
+            f"Available keys: {list(raw.keys())}"
+        )
 
+    result = {}
+
+    for task, source_key in task_key_map.items():
+        task_splits = raw[source_key]
+
+        missing_splits = [
+            split for split in split_names if split not in task_splits
+        ]
+        if missing_splits:
+            raise KeyError(
+                f"{source_key} is missing splits: {missing_splits}. "
+                f"Available keys: {list(task_splits.keys())}"
+            )
+
+        result[task] = {
+            split: task_splits[split]
+            for split in split_names
+        }
+
+    return result
 
 # ---------------------------------------------------------------------------
 # Task-Level Comparison Runners
