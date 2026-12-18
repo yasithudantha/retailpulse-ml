@@ -1,6 +1,6 @@
 # Sprint 03 (Part 4) — Overall Revenue Accounting, Pareto Contribution & Visual Report
 
-- **Generated (UTC):** `2026-12-14T09:59:12.772858+00:00`
+- **Generated (UTC):** `2026-12-14T14:25:16.014373+00:00`
 
 ## 1. Gross-to-Net Revenue Accounting & Overall KPIs
 

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T14:11:25.972354+00:00",
+  "generated_at_utc": "2026-12-14T14:30:36.202260+00:00",
   "basket_stats": {
     "total_active_invoices_all": 39225,
     "total_merchandise_baskets": 39225,
@@ -22,8 +22,8 @@
     "min_confidence": 0.3,
     "min_lift": 1.5,
     "max_itemset_len": 3,
-    "apriori_seconds": 47.9156,
-    "fpgrowth_seconds": 11.4363,
+    "apriori_seconds": 25.5341,
+    "fpgrowth_seconds": 7.7588,
     "total_frequent_itemsets": 930,
     "total_strong_rules": 546,
     "exact_parity": true
@@ -1181,7 +1181,7 @@
   ],
   "documented_observations": [
     "1. Multi-Item Basket Dominance: Out of 39,225 active merchandise invoices spanning 4,715 unique retail SKUs, 36,097 (92.03%) are multi-item baskets generating 97.36% of merchandise revenue (mean 25.1 SKUs/order, median 15 SKUs/order).",
-    "2. Apriori vs. FP-Growth Algorithmic Cross-Validation: Both Apriori (47.916s) and FP-Growth (11.436s) converged with 100% exact support-count parity (True), validating candidate-pruned and FP-Tree conditional pattern mining across the full invoice corpus.",
+    "2. Apriori vs. FP-Growth Algorithmic Cross-Validation: Both Apriori (25.534s) and FP-Growth (7.759s) converged with 100% exact support-count parity (True), validating candidate-pruned and FP-Tree conditional pattern mining across the full invoice corpus.",
     "3. Highest-Frequency Co-Occurring Product Pair: 'JUMBO BAG PINK POLKADOT' (22386) and 'JUMBO BAG RED RETROSPOT' (85099B) co-occur in 1,411 invoices (3.60% support, Jaccard=0.2938, Lift=6.23x).",
     "4. Strongest Association Rule by Lift: 'POPPY'S PLAYHOUSE LIVINGROOM' \u2192 'POPPY'S PLAYHOUSE KITCHEN' achieves Lift=44.67x with 84.16% confidence across 473 baskets (Support=1.21%).",
     "5. Primary Cross-Selling & Bundling Opportunity: Packaging 'POPPY'S PLAYHOUSE LIVINGROOM' with 'POPPY'S PLAYHOUSE KITCHEN' (84.2% attachment rate, 44.7x lift) represents the highest-conversion product bundle (Frequently Bought Together Checkout Widget & Wholesale Case Pack)."

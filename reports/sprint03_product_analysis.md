@@ -1,6 +1,6 @@
 # Sprint 03 (Part 3) — Product Performance, Purchasing Behaviour & Basket Affinity Report
 
-- **Generated (UTC):** `2026-12-14T09:44:22.912427+00:00`
+- **Generated (UTC):** `2026-12-14T14:24:32.356783+00:00`
 
 ## 1. Product Catalog & Performance KPIs
 
