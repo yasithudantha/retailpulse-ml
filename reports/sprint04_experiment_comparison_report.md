@@ -1,6 +1,6 @@
 # Sprint 04 (Part 13) — Preprocessing Experiment Comparison Report
 
-- **Generated (UTC):** `2026-12-18T15:35:07.420523+00:00`
+- **Generated (UTC):** `2026-12-18T15:39:56.933393+00:00`
 - **Zero-IQR Columns Safely Left Unclipped:** `{'task_a': [], 'task_b': ['rev_lag_1m', 'rev_lag_2m', 'rev_lag_3m', 'rev_lag_12m', 'orders_lag_1m'], 'task_c': []}`
 - **Normality vs. Performance Spearman (rho, p):** `{'task_a_lr_pr_auc': {'rho': 0.057, 'p_value': 0.8687}, 'task_b_ridge_neg_rmse': {'rho': -0.714, 'p_value': 0.0136}, 'task_c_nondegen_euc_sil': {'rho': -0.704, 'p_value': 0.0774}}`
 

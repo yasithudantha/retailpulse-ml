@@ -17,10 +17,10 @@ from src.preprocessing.experiment_comparison import (
 
 def test_iqr_clipper_zero_iqr_safe_and_train_only() -> None:
     X_tr = pd.DataFrame(
-        {
-            "sparse_lag": [0.0, 0.0, 0.0, 0.0, 0.0, 50.0, 120.0],  # Q1=0, Q3=0 -> IQR=0
-            "dense_val": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 100.0],
-        }
+    {
+        "sparse_lag": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 50.0, 120.0],
+        "dense_val": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 100.0],
+    }
     )
     clip = IQRClipper(multiplier=1.5).fit(X_tr)
     assert clip.zero_iqr_indices_ == [0]
