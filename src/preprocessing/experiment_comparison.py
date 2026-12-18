@@ -44,6 +44,7 @@ Outputs:
 from __future__ import annotations
 
 import argparse
+from curses import raw
 import json
 import logging
 import sys
@@ -284,6 +285,18 @@ def _load_frozen_splits(processed_dir: Path) -> dict[str, dict[str, pd.DataFrame
     logger.info("Frozen split parquets not found; regenerating via build_three_way_splits().")
     tx_df, cust_df = load_part10_datasets(processed_dir)
     raw = build_three_way_splits(tx_df, cust_df)
+    print("\nDEBUG: build_three_way_splits()")
+    print("Returned type:", type(raw))
+
+    if isinstance(raw, dict):
+        print("Returned keys:", list(raw.keys()))
+
+        for key, value in raw.items():
+            print(f"\nKey: {key}")
+            print("Value type:", type(value))
+
+            if isinstance(value, dict):
+                print("Nested keys:", list(value.keys()))
     return {t: {s: raw[t][s] for s in ("train", "val", "test")} for t in ("a", "b", "c")}
 
 
