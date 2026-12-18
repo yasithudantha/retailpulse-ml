@@ -1,11 +1,11 @@
 # Sprint 03 (Part 8) — Purchase Behaviour & Market Basket Analysis Report
 
-- **Generated (UTC):** `2026-12-14T14:11:25.988225+00:00`
+- **Generated (UTC):** `2026-12-14T14:30:36.207331+00:00`
 - **Active Merchandise Baskets Analyzed:** `39,225` (from `39,225` active invoices)
 - **Multi-Item Baskets (>= 2 Distinct SKUs):** `36,097` (`92.03%`, generating `97.36%` of revenue)
 - **Basket Size Stats:** Mean `25.12` SKUs | Median `15.0` | IQR `22.0` | P90 `51.0` | Max `1106`
 - **Mining Thresholds:** `min_support = 0.0120` (`>= 471` baskets), `min_confidence = 0.30`, `min_lift = 1.50`
-- **Algorithm Parity & Runtime:** Apriori `47.916s` vs. FP-Growth `11.436s` | Frequent Itemsets: `930` | Exact Parity: `True`
+- **Algorithm Parity & Runtime:** Apriori `25.534s` vs. FP-Growth `7.759s` | Frequent Itemsets: `930` | Exact Parity: `True`
 
 ## 1. Top 15 Frequently Co-Occurring Product Pairs
 
@@ -63,7 +63,7 @@
 ## 4. Documented Market Basket Analysis Observations
 
 - 1. Multi-Item Basket Dominance: Out of 39,225 active merchandise invoices spanning 4,715 unique retail SKUs, 36,097 (92.03%) are multi-item baskets generating 97.36% of merchandise revenue (mean 25.1 SKUs/order, median 15 SKUs/order).
-- 2. Apriori vs. FP-Growth Algorithmic Cross-Validation: Both Apriori (47.916s) and FP-Growth (11.436s) converged with 100% exact support-count parity (True), validating candidate-pruned and FP-Tree conditional pattern mining across the full invoice corpus.
+- 2. Apriori vs. FP-Growth Algorithmic Cross-Validation: Both Apriori (25.534s) and FP-Growth (7.759s) converged with 100% exact support-count parity (True), validating candidate-pruned and FP-Tree conditional pattern mining across the full invoice corpus.
 - 3. Highest-Frequency Co-Occurring Product Pair: 'JUMBO BAG PINK POLKADOT' (22386) and 'JUMBO BAG RED RETROSPOT' (85099B) co-occur in 1,411 invoices (3.60% support, Jaccard=0.2938, Lift=6.23x).
 - 4. Strongest Association Rule by Lift: 'POPPY'S PLAYHOUSE LIVINGROOM' → 'POPPY'S PLAYHOUSE KITCHEN' achieves Lift=44.67x with 84.16% confidence across 473 baskets (Support=1.21%).
 - 5. Primary Cross-Selling & Bundling Opportunity: Packaging 'POPPY'S PLAYHOUSE LIVINGROOM' with 'POPPY'S PLAYHOUSE KITCHEN' (84.2% attachment rate, 44.7x lift) represents the highest-conversion product bundle (Frequently Bought Together Checkout Widget & Wholesale Case Pack).

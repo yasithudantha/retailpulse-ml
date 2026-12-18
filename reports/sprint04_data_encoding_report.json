@@ -1,0 +1,581 @@
+{
+  "generated_at_utc": "2026-12-17T11:17:05.223875+00:00",
+  "consistency_summary": {
+    "tx_rows": 1003340,
+    "cust_rows": 5839,
+    "raw_stock_code_unique": 4724,
+    "normalized_stock_code_unique": 4724,
+    "stock_code_case_variants_merged": 0,
+    "skus_with_multi_raw_descriptions": 596,
+    "skus_with_multi_norm_descriptions": 595,
+    "suspicious_or_blank_desc_rows": 711,
+    "suspicious_or_blank_desc_pct": 0.07,
+    "non_iso_or_alias_country_labels": [
+      "Channel Islands",
+      "European Community",
+      "Unspecified",
+      "West Indies"
+    ],
+    "country_whitespace_mismatch_rows": 0,
+    "description_tfidf_100_vocab": 100,
+    "description_tfidf_100_sparsity_pct": 97.98,
+    "top50_sku_revenue_pct": 18.93,
+    "top200_sku_revenue_pct": 41.74,
+    "top500_sku_revenue_pct": 62.79,
+    "sku_price_prediction_log_r2": 0.7875,
+    "sku_price_prediction_mae_gbp": 0.6646
+  },
+  "temporal_task_meta": {
+    "cutoff_date": "2011-06-12T12:50:00",
+    "horizon_days": 180,
+    "historical_customers": 4943,
+    "positive_repeat_rate_pct": 51.91,
+    "invoice_no_timestamp_spearman": 1.0
+  },
+  "categorical_inventory": [
+    {
+      "feature": "country (Tx)",
+      "table": "Transaction",
+      "category_type": "Nominal",
+      "unique_categories": 43,
+      "cardinality_tier": "Medium (10\u2013100)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 39,
+      "rare_rows_pct": 3.38,
+      "recommended_encoding": "OHE-Grouped + Binary / Target / Freq",
+      "label_consistency_note": "Contains EIRE/RSA/Unspecified/non-ISO region labels"
+    },
+    {
+      "feature": "country (Customer)",
+      "table": "Customer",
+      "category_type": "Nominal",
+      "unique_categories": 41,
+      "cardinality_tier": "Medium (10\u2013100)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 37,
+      "rare_rows_pct": 4.78,
+      "recommended_encoding": "OHE-Grouped + Binary / is_uk",
+      "label_consistency_note": "UK dominates ~90% of customers; heavy rare tail"
+    },
+    {
+      "feature": "stock_code",
+      "table": "Transaction",
+      "category_type": "Nominal (High-Card.)",
+      "unique_categories": 4724,
+      "cardinality_tier": "High (>100)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 4723,
+      "rare_rows_pct": 99.44,
+      "recommended_encoding": "Frequency / Target / Embeddings (NO full OHE)",
+      "label_consistency_note": "Case variants & non-merchandise codes exist"
+    },
+    {
+      "feature": "description",
+      "table": "Transaction",
+      "category_type": "Free-Text / Nominal",
+      "unique_categories": 5324,
+      "cardinality_tier": "High (>100)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 5323,
+      "rare_rows_pct": 99.44,
+      "recommended_encoding": "Exclude raw OHE; TF-IDF+SVD for NLP only",
+      "label_consistency_note": "Multiple strings per SKU + blank/?/adjustment text"
+    },
+    {
+      "feature": "weekday_num",
+      "table": "Transaction",
+      "category_type": "Ordinal / Cyclic (0\u20136)",
+      "unique_categories": 7,
+      "cardinality_tier": "Low (<10)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 1,
+      "rare_rows_pct": 0.04,
+      "recommended_encoding": "Cyclic sin/cos + is_weekend / OHE",
+      "label_consistency_note": "Natural circular order Mon(0)\u2026Sun(6)"
+    },
+    {
+      "feature": "month_num",
+      "table": "Transaction",
+      "category_type": "Ordinal / Cyclic (1\u201312)",
+      "unique_categories": 12,
+      "cardinality_tier": "Medium (10\u2013100)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 0,
+      "rare_rows_pct": 0.0,
+      "recommended_encoding": "Cyclic sin/cos + is_q4_peak / OHE",
+      "label_consistency_note": "Natural circular order Jan(1)\u2026Dec(12)"
+    },
+    {
+      "feature": "is_uk / is_weekend / is_b2b",
+      "table": "Transaction",
+      "category_type": "Binary Flag",
+      "unique_categories": 2,
+      "cardinality_tier": "Low (<10)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 0,
+      "rare_rows_pct": 0.0,
+      "recommended_encoding": "Keep as uint8 (0/1)",
+      "label_consistency_note": "Already numerically encoded"
+    },
+    {
+      "feature": "rfm_tier_expl",
+      "table": "Customer",
+      "category_type": "Ordinal (5 Tiers)",
+      "unique_categories": 5,
+      "cardinality_tier": "Low (<10)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 0,
+      "rare_rows_pct": 0.0,
+      "recommended_encoding": "Ordinal (0\u20134) or OHE (Exploratory ONLY!)",
+      "label_consistency_note": "Post-hoc segment; LEAKY if fed to historical churn"
+    },
+    {
+      "feature": "invoice_no",
+      "table": "Transaction",
+      "category_type": "Identifier (High-Card.)",
+      "unique_categories": 39516,
+      "cardinality_tier": "Identifier (Exclude)",
+      "missing_count": 0,
+      "rare_categories_lt_0_5pct": 39516,
+      "rare_rows_pct": 100.0,
+      "recommended_encoding": "EXCLUDE from predictive encoding",
+      "label_consistency_note": "Monotonic timestamp surrogate; 100% unseen future"
+    },
+    {
+      "feature": "customer_id",
+      "table": "Transaction",
+      "category_type": "Identifier (High-Card.)",
+      "unique_categories": 5852,
+      "cardinality_tier": "Identifier (Exclude)",
+      "missing_count": 226761,
+      "rare_categories_lt_0_5pct": 5847,
+      "rare_rows_pct": 94.68,
+      "recommended_encoding": "EXCLUDE from predictive encoding",
+      "label_consistency_note": "Entity join key only; fails on new buyers"
+    }
+  ],
+  "dimensionality_comparison": [
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "1. Label Encoding",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Trees only (creates fake order for linear/KNN)"
+    },
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "2. One-Hot Full",
+      "output_columns": 43,
+      "est_dense_float64_mb": 329.16,
+      "est_sparsity_pct": 97.67,
+      "model_suitability": "Linear/SVM/NN (sparse rare columns)"
+    },
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "3. One-Hot Grouped (>=0.5%)",
+      "output_columns": 5,
+      "est_dense_float64_mb": 38.274,
+      "est_sparsity_pct": 80.0,
+      "model_suitability": "BEST low-dim linear/LR/MLP baseline"
+    },
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "4. Frequency Encoding",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Trees & linear (captures market size signal)"
+    },
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "5. Binary Bit Encoding",
+      "output_columns": 6,
+      "est_dense_float64_mb": 45.929,
+      "est_sparsity_pct": 50.0,
+      "model_suitability": "Compact alternative for trees/NNs"
+    },
+    {
+      "feature": "country (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 43,
+      "encoding_method": "6. Smoothed Target (OOF)",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Supervised linear/GBM (MUST fit inside CV)"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "1. Label Encoding",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "High-cardinality trees only (arbitrary IDs)"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "2. One-Hot Full",
+      "output_columns": 4724,
+      "est_dense_float64_mb": 36161.638,
+      "est_sparsity_pct": 99.98,
+      "model_suitability": "AVOID dense! Use sparse CSR only if needed"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "3. One-Hot Grouped (>=0.5%)",
+      "output_columns": 2,
+      "est_dense_float64_mb": 15.31,
+      "est_sparsity_pct": 50.0,
+      "model_suitability": "Losers bulk catalog tail into 'Other'"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "4. Frequency Encoding",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "BEST compact popularity proxy (all models)"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "5. Binary Bit Encoding",
+      "output_columns": 13,
+      "est_dense_float64_mb": 99.513,
+      "est_sparsity_pct": 50.0,
+      "model_suitability": "Compact tree/NN ID hash alternative"
+    },
+    {
+      "feature": "stock_code (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 4724,
+      "encoding_method": "6. Smoothed Target (OOF)",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "BEST product-level price/demand (CV only!)"
+    },
+    {
+      "feature": "weekday_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 7,
+      "encoding_method": "Ordinal / Integer (0\u20136)",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Trees OK; loses Sun\u2194Mon adjacency"
+    },
+    {
+      "feature": "weekday_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 7,
+      "encoding_method": "Cyclic (sin, cos)",
+      "output_columns": 2,
+      "est_dense_float64_mb": 15.31,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "BEST linear/NN/KNN (preserves circular wrap)"
+    },
+    {
+      "feature": "weekday_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 7,
+      "encoding_method": "One-Hot Encoding",
+      "output_columns": 7,
+      "est_dense_float64_mb": 53.584,
+      "est_sparsity_pct": 85.71,
+      "model_suitability": "Interpretable linear day effects"
+    },
+    {
+      "feature": "month_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 12,
+      "encoding_method": "Ordinal / Integer (1\u201312)",
+      "output_columns": 1,
+      "est_dense_float64_mb": 7.655,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Trees OK; Dec(12)\u2194Jan(1) gap = 11!"
+    },
+    {
+      "feature": "month_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 12,
+      "encoding_method": "Cyclic (sin, cos)",
+      "output_columns": 2,
+      "est_dense_float64_mb": 15.31,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "BEST linear/NN/KNN (Dec\u2194Jan distance = 1)"
+    },
+    {
+      "feature": "month_num (Tx)",
+      "n_rows": 1003340,
+      "unique_cats": 12,
+      "encoding_method": "One-Hot Encoding",
+      "output_columns": 12,
+      "est_dense_float64_mb": 91.859,
+      "est_sparsity_pct": 91.67,
+      "model_suitability": "Captures distinct Nov/Dec peaks"
+    },
+    {
+      "feature": "rfm_tier_expl (Cust)",
+      "n_rows": 5839,
+      "unique_cats": 5,
+      "encoding_method": "Ordinal Encoding (0\u20134)",
+      "output_columns": 1,
+      "est_dense_float64_mb": 0.045,
+      "est_sparsity_pct": 0.0,
+      "model_suitability": "Preserves At Risk < \u2026 < Champion order"
+    },
+    {
+      "feature": "rfm_tier_expl (Cust)",
+      "n_rows": 5839,
+      "unique_cats": 5,
+      "encoding_method": "One-Hot Encoding",
+      "output_columns": 5,
+      "est_dense_float64_mb": 0.223,
+      "est_sparsity_pct": 80.0,
+      "model_suitability": "Non-linear per-tier weights (exploratory only)"
+    }
+  ],
+  "encoding_ml_benchmark": [
+    {
+      "country_encoding": "0. Drop Country (Numeric Only)",
+      "feature_dim": 6,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7999,
+      "cv_roc_auc_std": 0.0087,
+      "cv_f1_mean": 0.7293
+    },
+    {
+      "country_encoding": "0. Drop Country (Numeric Only)",
+      "feature_dim": 6,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7881,
+      "cv_roc_auc_std": 0.0075,
+      "cv_f1_mean": 0.7137
+    },
+    {
+      "country_encoding": "0. Drop Country (Numeric Only)",
+      "feature_dim": 6,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8096,
+      "cv_roc_auc_std": 0.0097,
+      "cv_f1_mean": 0.7326
+    },
+    {
+      "country_encoding": "1. Label / Ordinal (Unordered)",
+      "feature_dim": 7,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7995,
+      "cv_roc_auc_std": 0.0091,
+      "cv_f1_mean": 0.7299
+    },
+    {
+      "country_encoding": "1. Label / Ordinal (Unordered)",
+      "feature_dim": 7,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7845,
+      "cv_roc_auc_std": 0.0093,
+      "cv_f1_mean": 0.7129
+    },
+    {
+      "country_encoding": "1. Label / Ordinal (Unordered)",
+      "feature_dim": 7,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8082,
+      "cv_roc_auc_std": 0.0099,
+      "cv_f1_mean": 0.7311
+    },
+    {
+      "country_encoding": "2. One-Hot Full",
+      "feature_dim": 47,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7979,
+      "cv_roc_auc_std": 0.0097,
+      "cv_f1_mean": 0.7301
+    },
+    {
+      "country_encoding": "2. One-Hot Full",
+      "feature_dim": 47,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7896,
+      "cv_roc_auc_std": 0.0082,
+      "cv_f1_mean": 0.7177
+    },
+    {
+      "country_encoding": "2. One-Hot Full",
+      "feature_dim": 47,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8056,
+      "cv_roc_auc_std": 0.01,
+      "cv_f1_mean": 0.7183
+    },
+    {
+      "country_encoding": "3. One-Hot Grouped (>=0.5%)",
+      "feature_dim": 12,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7999,
+      "cv_roc_auc_std": 0.0089,
+      "cv_f1_mean": 0.7312
+    },
+    {
+      "country_encoding": "3. One-Hot Grouped (>=0.5%)",
+      "feature_dim": 12,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7905,
+      "cv_roc_auc_std": 0.0081,
+      "cv_f1_mean": 0.7196
+    },
+    {
+      "country_encoding": "3. One-Hot Grouped (>=0.5%)",
+      "feature_dim": 12,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8085,
+      "cv_roc_auc_std": 0.0097,
+      "cv_f1_mean": 0.7312
+    },
+    {
+      "country_encoding": "4. Frequency Encoding",
+      "feature_dim": 7,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7995,
+      "cv_roc_auc_std": 0.0092,
+      "cv_f1_mean": 0.73
+    },
+    {
+      "country_encoding": "4. Frequency Encoding",
+      "feature_dim": 7,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7894,
+      "cv_roc_auc_std": 0.0092,
+      "cv_f1_mean": 0.716
+    },
+    {
+      "country_encoding": "4. Frequency Encoding",
+      "feature_dim": 7,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.809,
+      "cv_roc_auc_std": 0.0103,
+      "cv_f1_mean": 0.7325
+    },
+    {
+      "country_encoding": "5. Binary Bit Encoding",
+      "feature_dim": 12,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.8003,
+      "cv_roc_auc_std": 0.0094,
+      "cv_f1_mean": 0.7303
+    },
+    {
+      "country_encoding": "5. Binary Bit Encoding",
+      "feature_dim": 12,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7899,
+      "cv_roc_auc_std": 0.0087,
+      "cv_f1_mean": 0.7181
+    },
+    {
+      "country_encoding": "5. Binary Bit Encoding",
+      "feature_dim": 12,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8086,
+      "cv_roc_auc_std": 0.0094,
+      "cv_f1_mean": 0.7312
+    },
+    {
+      "country_encoding": "6. Smoothed Target (OOF)",
+      "feature_dim": 7,
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7998,
+      "cv_roc_auc_std": 0.0089,
+      "cv_f1_mean": 0.7296
+    },
+    {
+      "country_encoding": "6. Smoothed Target (OOF)",
+      "feature_dim": 7,
+      "model": "KNN Classifier (k=15)",
+      "cv_roc_auc_mean": 0.7881,
+      "cv_roc_auc_std": 0.0083,
+      "cv_f1_mean": 0.7142
+    },
+    {
+      "country_encoding": "6. Smoothed Target (OOF)",
+      "feature_dim": 7,
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8081,
+      "cv_roc_auc_std": 0.0104,
+      "cv_f1_mean": 0.7339
+    }
+  ],
+  "id_exclusion_audit": [
+    {
+      "entity": "invoice_no",
+      "future_rows_unseen_pct": 100.0,
+      "future_unique_unseen_pct": 100.0,
+      "verdict": "EXCLUDE \u2014 Spearman \u03c1 vs invoice_date = 1.0000 (timestamp surrogate!)"
+    },
+    {
+      "entity": "customer_id",
+      "future_rows_unseen_pct": 21.04,
+      "future_unique_unseen_pct": 25.88,
+      "verdict": "EXCLUDE \u2014 New customers have unseen IDs; encode behavior via RFM instead"
+    },
+    {
+      "entity": "stock_code",
+      "future_rows_unseen_pct": 14.11,
+      "future_unique_unseen_pct": 10.97,
+      "verdict": "Cold-start exists \u2014 use Freq/Target with global fallback (not raw OHE)"
+    },
+    {
+      "entity": "description",
+      "future_rows_unseen_pct": 15.59,
+      "future_unique_unseen_pct": 14.56,
+      "verdict": "Noisy/redundant vs stock_code \u2014 exclude raw; TF-IDF only for NLP/cold-start"
+    }
+  ],
+  "leakage_audit": [
+    {
+      "scenario": "SAFE: Pre-Cutoff Historical RFM (< cutoff)",
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.7999,
+      "cv_roc_auc_std": 0.0087
+    },
+    {
+      "scenario": "SAFE: Pre-Cutoff Historical RFM (< cutoff)",
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8096,
+      "cv_roc_auc_std": 0.0097
+    },
+    {
+      "scenario": "LEAKY: Full-Horizon RFM + Segment Tier (Future Info!)",
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.9998,
+      "cv_roc_auc_std": 0.0002
+    },
+    {
+      "scenario": "LEAKY: Full-Horizon RFM + Segment Tier (Future Info!)",
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 1.0,
+      "cv_roc_auc_std": 0.0
+    }
+  ]
+}

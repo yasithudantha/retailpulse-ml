@@ -1,0 +1,204 @@
+{
+  "generated_at_utc": "2026-12-18T15:00:15.471805+00:00",
+  "diagnostics": {
+    "split_counts": {
+      "task_a": {
+        "train": 4575,
+        "val": 4943,
+        "test": 5248
+      },
+      "task_b": {
+        "train": 47103,
+        "val": 5401,
+        "test": 5622
+      },
+      "task_c": {
+        "train": 4087,
+        "val": 876,
+        "test": 876
+      },
+      "tx": {
+        "train": 702338,
+        "val": 150501,
+        "test": 150501
+      }
+    },
+    "task_a_pos_rates_pct": {
+      "train": 35.23,
+      "val": 32.19,
+      "test": 43.54
+    },
+    "task_b_months": {
+      "train": [
+        "2010-12",
+        "2011-01",
+        "2011-02",
+        "2011-03",
+        "2011-04",
+        "2011-05",
+        "2011-06",
+        "2011-07",
+        "2011-08",
+        "2011-09"
+      ],
+      "val": [
+        "2011-10"
+      ],
+      "test": [
+        "2011-11"
+      ]
+    },
+    "tx_date_bounds": {
+      "train": [
+        "2009-12-01T07:45:00",
+        "2011-06-16T17:08:00"
+      ],
+      "val": [
+        "2011-06-16T17:12:00",
+        "2011-10-09T13:11:00"
+      ],
+      "test": [
+        "2011-10-09T13:11:00",
+        "2011-12-09T12:50:00"
+      ]
+    },
+    "mutation_deltas": {
+      "imputer_state_diff": 0.0,
+      "scaler_poison_delta": 0.0,
+      "encoder_cat_diff": 0.0,
+      "clipper_state_diff": 0.0,
+      "yeojohnson_delta": 0.0,
+      "val_vs_refit_A": 0.7195,
+      "test_vs_refit_B": 1.4754,
+      "test_vs_refit_C": 0.3261,
+      "future_tx_999x_A": 0.0,
+      "future_tx_999x_B": 0.0
+    },
+    "target_correlations": {
+      "task_a": {
+        "recency_days": 0.3558,
+        "purchase_frequency": 0.3041,
+        "monetary_value_gbp": 0.1642,
+        "aov_gbp": 0.0732,
+        "tenure_days": 0.1397,
+        "interpurchase_gap_mean_days": 0.2243,
+        "avg_qty_per_order": 0.0023,
+        "n_unique_skus": 0.3007,
+        "active_months": 0.4647,
+        "last_weekday": 0.0091,
+        "last_month": 0.217
+      },
+      "task_b": {
+        "rev_lag_1m": 0.4905,
+        "rev_lag_2m": 0.5247,
+        "rev_lag_3m": 0.5243,
+        "rev_lag_12m": 0.6154,
+        "rev_roll_3m_mean": 0.6062,
+        "rev_roll_3m_std": 0.5659,
+        "orders_lag_1m": 0.2736,
+        "orders_roll_3m_sum": 0.3365,
+        "cum_revenue_gbp": 0.6755,
+        "cum_orders": 0.404,
+        "tenure_months": 0.0643,
+        "recency_months": 0.1024,
+        "aov_hist_gbp": 0.2394,
+        "active_months_prior": 0.2486,
+        "target_month": 0.0162
+      }
+    },
+    "window_audit": {
+      "task_a_min_buffer_seconds": 480.0,
+      "task_b_min_recency_months": 1,
+      "task_b_excluded_partial_month": "2011-12"
+    },
+    "all_gates_passed": true,
+    "gates_passed_count": 12,
+    "gates_total_count": 12
+  },
+  "gates": [
+    {
+      "gate": "G01",
+      "item": "Define Train / Val / Test Datasets",
+      "passed": true,
+      "metric": "A:4575/4943/5248 | B:47103/5401/5622 | C:4087/876/876",
+      "detail": "Customer ID overlap in Task C splits = 0"
+    },
+    {
+      "gate": "G02",
+      "item": "Chronological Splitting (Time-Dependent)",
+      "passed": true,
+      "metric": "A=True, B=True, Tx=True",
+      "detail": "Task A 90d disjoint horizons; Task B val=2011-10, test=2011-11; Tx boundary timestamp ties=0/26"
+    },
+    {
+      "gate": "G03",
+      "item": "Fit Imputers Using Train Data Only",
+      "passed": true,
+      "metric": "state_diffs=0, gap_med_delta=0.0e+00",
+      "detail": "Fitted Task A gap median=57.170d == Train median=57.170d (Val/Test poisoned with 1e9)"
+    },
+    {
+      "gate": "G04",
+      "item": "Fit Scalers Using Train Data Only",
+      "passed": true,
+      "metric": "poison_delta=0.0e+00, val_|mean|=0.0232",
+      "detail": "Scaler mean_/scale_/center_ invariant under 1e9 Val/Test poisoning; Val not re-centered to 0"
+    },
+    {
+      "gate": "G05",
+      "item": "Fit Encoders Using Train Data Only",
+      "passed": true,
+      "metric": "cat_diffs=0, unseen_leaked=False, val_only=0",
+      "detail": "OHE learned 40 Train categories only; '__POISON_UNSEEN_ZEPPELIN__' mapped safely to infrequent bucket"
+    },
+    {
+      "gate": "G06",
+      "item": "Fit Transform Params on Train Only",
+      "passed": true,
+      "metric": "clip_diffs=0, yj_lambda_delta=0.0e+00",
+      "detail": "NamedPercentileClipper bounds & Yeo-Johnson lambdas_ invariant under 1e9 poisoning"
+    },
+    {
+      "gate": "G07",
+      "item": "Apply Fitted Transforms to Val & Test",
+      "passed": true,
+      "metric": "dA=0.720, dB=1.475, dC=0.326",
+      "detail": "Non-zero delta vs fresh fit_transform proves Train parameters applied without refitting Val/Test"
+    },
+    {
+      "gate": "G08",
+      "item": "Prevent Target Leakage in Features",
+      "passed": true,
+      "metric": "banned=0, max|r| A=0.465, B=0.675",
+      "detail": "Zero banned target/future substrings; no degenerate proxy feature (|r| < 0.99)"
+    },
+    {
+      "gate": "G09",
+      "item": "No Future Tx in Historical Features",
+      "passed": true,
+      "metric": "dA=0.0e+00, dB=0.0e+00, cat_diff=0",
+      "detail": "999x corruption of future tx mutated Task B target (True) while leaving ALL X_test features bit-exact identical"
+    },
+    {
+      "gate": "G10",
+      "item": "Correct Customer Observation Window",
+      "passed": true,
+      "metric": "A_min_buf=480s, B_min_rec=1m",
+      "detail": "All history < cutoff; tenure >= recency; partial month '2011-12' excluded across Train/Val/Test"
+    },
+    {
+      "gate": "G11",
+      "item": "Train / Val / Test Structural Consistency",
+      "passed": true,
+      "metric": "A:12->18 | B:16->24 | C_mag:3->3 | C_per:3->3",
+      "detail": "Identical feature dims, unique prefixed names, zero NaN/Inf across all 4 pipelines x 3 splits"
+    },
+    {
+      "gate": "G12",
+      "item": "Test Pipeline on Unseen / Edge Data",
+      "passed": true,
+      "metric": "4/4 pipelines passed batch & 1-row",
+      "detail": "Survived cold-start, all-NaN/None, unseen countries ('Wakanda'/'Atlantis'), 100x whales & cyclical edges"
+    }
+  ]
+}
